@@ -10,7 +10,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "gulf-middle-east",
       "southeast-asia",
@@ -44,7 +44,8 @@
         "symbol": "$",
         "amount": 6.0
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "a9a536e8-824d-4133-810f-273cf321ec2e",
@@ -57,7 +58,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -92,7 +93,8 @@
         "symbol": "$",
         "amount": 6.0
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "604db8e3-5216-40ec-aab5-01d57d1e2326",
@@ -105,7 +107,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -140,7 +142,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "a5ecfc55-76a5-4186-bacd-f8c7e1bafcef",
@@ -153,7 +156,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -188,7 +191,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "3d1063d0-2eef-49a9-a5a1-b153b063e252",
@@ -201,7 +205,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -236,7 +240,8 @@
         "symbol": "$",
         "amount": 5.3
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "504b5357-5054-4a27-b203-31a01211d544",
@@ -249,7 +254,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -284,7 +289,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "8faf2ece-a8d3-4661-af06-fc229baf9845",
@@ -297,7 +303,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -332,7 +338,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "e7fdb5e7-1beb-4faf-8279-f75c56837841",
@@ -345,7 +352,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -380,7 +387,8 @@
         "symbol": "$",
         "amount": 4.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "537460b9-760c-45e9-a9df-a020fe3fb4ec",
@@ -393,7 +401,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -428,7 +436,8 @@
         "symbol": "$",
         "amount": 4.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "a87f8b9b-5619-424b-9b1b-5c0f24c15995",
@@ -441,7 +450,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south"
     ],
@@ -472,7 +481,8 @@
         "symbol": "$",
         "amount": 16.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "8a9ce1da-e264-4414-94da-56b28b333c91",
@@ -485,7 +495,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south"
     ],
@@ -516,7 +526,8 @@
         "symbol": "$",
         "amount": 12.0
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "44d4a3d5-666c-4aac-8a61-aced4a2438e2",
@@ -529,7 +540,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south"
     ],
@@ -560,7 +571,8 @@
         "symbol": "$",
         "amount": 7.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "41e9716e-15b9-45cc-a585-8a7b5dcd7007",
@@ -573,7 +585,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -608,7 +620,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "11c4555e-d470-42d2-9be5-e50f0c3a989d",
@@ -621,7 +634,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -656,7 +669,8 @@
         "symbol": "$",
         "amount": 7.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "275d1b21-fb58-401f-a1f5-a6377b34d1db",
@@ -669,7 +683,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -704,7 +718,8 @@
         "symbol": "$",
         "amount": 7.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "182dbcc2-35a9-4dff-bae8-07d719c862cd",
@@ -717,7 +732,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -752,7 +767,8 @@
         "symbol": "$",
         "amount": 7.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "2ecb67ea-8fd4-4b13-a2cb-8c07217fc93c",
@@ -765,7 +781,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -800,7 +816,8 @@
         "symbol": "$",
         "amount": 8.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "8e097558-d544-48c7-8dcd-39610ee3ed04",
@@ -813,7 +830,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -848,7 +865,8 @@
         "symbol": "$",
         "amount": 7.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "4e88ca65-fc2a-4863-87d0-18e2b1bcfb93",
@@ -861,7 +879,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -896,7 +914,8 @@
         "symbol": "$",
         "amount": 12.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "53e813c3-fd75-4e86-a731-68099273400d",
@@ -909,7 +928,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -944,7 +963,8 @@
         "symbol": "$",
         "amount": 10.3
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "c259c16a-aac5-41f0-8bb8-4e6b171d787e",
@@ -957,7 +977,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -992,7 +1012,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "0d871ecf-4577-462f-a834-a153f566ef42",
@@ -1005,7 +1026,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1040,7 +1061,8 @@
         "symbol": "$",
         "amount": 6.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "28c72346-c87f-45f4-aba8-567f73606cdb",
@@ -1053,7 +1075,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1088,7 +1110,8 @@
         "symbol": "$",
         "amount": 6.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "b986b318-4255-4728-a26b-d319f705857b",
@@ -1101,7 +1124,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1136,7 +1159,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "fab612c5-4e6d-4a01-b460-7729b46b7f19",
@@ -1149,7 +1173,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1184,7 +1208,8 @@
         "symbol": "$",
         "amount": 5.4
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "4c978aed-4748-47ca-bc23-28b05f2f4f8e",
@@ -1197,7 +1222,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1232,7 +1257,8 @@
         "symbol": "$",
         "amount": 6.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "6efc26e3-8b75-4b06-884a-bbc2b6ae33d0",
@@ -1245,7 +1271,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1280,7 +1306,8 @@
         "symbol": "$",
         "amount": 6.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "c0d2fd4b-6bc7-49a4-87fd-c92c68dc201d",
@@ -1293,7 +1320,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1328,7 +1355,8 @@
         "symbol": "$",
         "amount": 6.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "307446b1-2759-43d4-81e8-0c3dd201eab1",
@@ -1341,7 +1369,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1376,7 +1404,8 @@
         "symbol": "$",
         "amount": 5.4
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "4c480067-f659-454c-847f-0dd7e1384332",
@@ -1389,7 +1418,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1424,7 +1453,8 @@
         "symbol": "$",
         "amount": 6.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "71ec7ffd-a75d-480d-9810-0351a5f8ff88",
@@ -1437,7 +1467,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1472,7 +1502,8 @@
         "symbol": "$",
         "amount": 6.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "00f6f823-c183-482f-82de-0389ad22bf2a",
@@ -1485,7 +1516,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1520,7 +1551,8 @@
         "symbol": "$",
         "amount": 7.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "4bc2e996-4093-4a83-bed7-c66b5c032f5c",
@@ -1533,7 +1565,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1568,7 +1600,8 @@
         "symbol": "$",
         "amount": 7.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "292fe8a8-48fa-4079-a5a4-a1e2139f923f",
@@ -1581,7 +1614,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1616,7 +1649,8 @@
         "symbol": "$",
         "amount": 6.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "43190c97-0f92-4a91-ab2d-9eade1f91b7d",
@@ -1629,7 +1663,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1664,7 +1698,8 @@
         "symbol": "$",
         "amount": 6.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "d5e7fa21-cfd2-43a3-b848-8daf684a2001",
@@ -1677,7 +1712,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1712,7 +1747,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "0964f24a-cf84-481e-89d1-d4d897ab6cfb",
@@ -1725,7 +1761,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1760,7 +1796,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "c3888171-5612-443f-9fb3-392cc1c07823",
@@ -1773,7 +1810,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "gulf-middle-east",
       "southeast-asia",
@@ -1807,7 +1844,8 @@
         "symbol": "$",
         "amount": 7.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "56f060b4-dcff-449b-ad1b-91c69bae6b0e",
@@ -1820,7 +1858,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1855,7 +1893,8 @@
         "symbol": "$",
         "amount": 7.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "60505bd1-f446-45c1-a1ca-8f572bb139fa",
@@ -1868,7 +1907,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1903,7 +1942,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "ade5797e-bf08-45fe-8ee5-56c91af7fe59",
@@ -1916,7 +1956,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1951,7 +1991,8 @@
         "symbol": "$",
         "amount": 6.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "9a511752-2031-45d1-9f19-f85e82db67e6",
@@ -1964,7 +2005,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -1999,7 +2040,8 @@
         "symbol": "$",
         "amount": 7.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "da8462f6-de38-4f5a-91ce-f5eda6470952",
@@ -2012,7 +2054,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -2047,7 +2089,8 @@
         "symbol": "$",
         "amount": 6.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "b8dbb616-9451-4e56-b98a-8e8656715a21",
@@ -2060,7 +2103,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -2095,7 +2138,8 @@
         "symbol": "$",
         "amount": 6.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "7149a8a3-51a7-4d28-8c9b-c1790e5cec72",
@@ -2108,7 +2152,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -2143,7 +2187,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "860d849d-1cb6-4a16-a225-63250cb72408",
@@ -2156,7 +2201,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -2191,7 +2236,8 @@
         "symbol": "$",
         "amount": 6.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "9a431e48-fafd-4fae-96c7-977eecc0dbdb",
@@ -2204,7 +2250,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -2239,7 +2285,8 @@
         "symbol": "$",
         "amount": 6.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "93deb31e-7fbe-4cfc-9a21-fed6730433bc",
@@ -2287,7 +2334,8 @@
         "symbol": "$",
         "amount": 1.2
       }
-    }
+    },
+    "sweet": 2
   },
   {
     "id": "2ddf2f3a-7d1f-4534-8d04-059c2876ca8e",
@@ -2335,7 +2383,8 @@
         "symbol": "$",
         "amount": 1.2
       }
-    }
+    },
+    "sweet": 2
   },
   {
     "id": "bc031733-11d3-42c1-a926-a5ae68747e86",
@@ -2383,7 +2432,8 @@
         "symbol": "$",
         "amount": 0.5
       }
-    }
+    },
+    "sweet": 3
   },
   {
     "id": "63965a2c-f373-41ab-94ae-d28e7db98d3a",
@@ -2431,7 +2481,8 @@
         "symbol": "$",
         "amount": 0.5
       }
-    }
+    },
+    "sweet": 3
   },
   {
     "id": "e2a5d706-ffc2-484b-bf75-420bb1708d32",
@@ -2479,7 +2530,8 @@
         "symbol": "$",
         "amount": 0.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "b90ac6dd-2f8a-487f-a36e-02a41c92cbed",
@@ -2527,7 +2579,8 @@
         "symbol": "$",
         "amount": 0.5
       }
-    }
+    },
+    "sweet": 3
   },
   {
     "id": "45daa3a6-8dca-4bdd-b9ca-e67714320a3b",
@@ -2540,7 +2593,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -2575,7 +2628,8 @@
         "symbol": "$",
         "amount": 7.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "dfac2b43-5c31-4271-96a8-af6edce43e73",
@@ -2588,7 +2642,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -2623,7 +2677,8 @@
         "symbol": "$",
         "amount": 7.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "7c783416-802b-4172-b99a-36a84bc0c23a",
@@ -2636,7 +2691,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -2671,7 +2726,8 @@
         "symbol": "$",
         "amount": 7.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "311cb1e1-984c-4d9b-8f11-699dc5afe15d",
@@ -2684,7 +2740,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -2719,7 +2775,8 @@
         "symbol": "$",
         "amount": 7.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "22e5923d-b76c-44cf-8d4a-efdf3bc1b184",
@@ -2732,7 +2789,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -2767,7 +2824,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "268ddce1-360d-4967-bc63-ee443e4acdc1",
@@ -2780,7 +2838,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -2815,7 +2873,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "7077252c-6937-47e5-897a-3b34d3e1078d",
@@ -2828,7 +2887,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -2863,7 +2922,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "7a02d4db-307a-41b6-8e58-f0f47a587ff9",
@@ -2876,7 +2936,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -2911,7 +2971,8 @@
         "symbol": "$",
         "amount": 7.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "acb46f0c-e737-4821-b23b-1accce9e9a14",
@@ -2924,7 +2985,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -2959,7 +3020,8 @@
         "symbol": "$",
         "amount": 7.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "ed0f33bb-c8da-4441-b85e-3d0e5658a46c",
@@ -2972,7 +3034,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3007,7 +3069,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "a2229348-34e3-49b7-a476-c91778699c21",
@@ -3020,7 +3083,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3055,7 +3118,8 @@
         "symbol": "$",
         "amount": 6.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "9da3e96c-e240-42b1-a64a-e977bbe6d35b",
@@ -3068,7 +3132,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3103,7 +3167,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "7139c1c8-2b2e-4cc5-aca2-030b30226bb9",
@@ -3116,7 +3181,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3151,7 +3216,8 @@
         "symbol": "$",
         "amount": 7.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "98d074bd-e152-49d5-8d6c-f4292ea072ce",
@@ -3164,7 +3230,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3199,7 +3265,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "2328d89b-ef99-4aea-b9ff-82cdd70b14ce",
@@ -3212,7 +3279,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3247,7 +3314,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "337038ab-7911-4fd8-aec5-1eeb9dbeca93",
@@ -3260,7 +3328,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3295,7 +3363,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "91dbaf95-96db-4c85-bea9-0110ef3afd9e",
@@ -3308,7 +3377,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3343,7 +3412,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "0dfaf207-3a50-4ffa-a8b2-b6a05af7aae2",
@@ -3356,7 +3426,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3391,7 +3461,8 @@
         "symbol": "$",
         "amount": 6.0
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "bd02de3f-6d2b-431d-902e-0bf1ed41017a",
@@ -3404,7 +3475,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "gulf-middle-east",
       "southeast-asia",
@@ -3438,7 +3509,8 @@
         "symbol": "$",
         "amount": 6.0
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "9b826909-f916-4e38-b061-0dcc090433dd",
@@ -3451,7 +3523,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3486,7 +3558,8 @@
         "symbol": "$",
         "amount": 5.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "a698fb42-48d6-4f1a-837e-3620d7b1f0b7",
@@ -3499,7 +3572,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3534,7 +3607,8 @@
         "symbol": "$",
         "amount": 5.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "0839570a-4405-459b-a7ea-3d8f5ff705a2",
@@ -3547,7 +3621,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3582,7 +3656,8 @@
         "symbol": "$",
         "amount": 5.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "61b64905-79a1-4e22-9f80-77a3bcb4e6c4",
@@ -3595,7 +3670,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3630,7 +3705,8 @@
         "symbol": "$",
         "amount": 5.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "9aefe655-fe5c-40fe-953a-ca333002b185",
@@ -3643,7 +3719,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "gulf-middle-east",
       "southeast-asia",
@@ -3677,7 +3753,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "e6b5e3ac-2f0d-4ef5-92db-1addf540e312",
@@ -3690,7 +3767,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "gulf-middle-east",
       "southeast-asia",
@@ -3724,7 +3801,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "a883a36f-8117-4b8a-94e0-fd402bf9edbe",
@@ -3737,7 +3815,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3772,7 +3850,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "011dd3b4-8f7b-4838-ab6f-3790a01807a5",
@@ -3785,7 +3864,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3820,7 +3899,8 @@
         "symbol": "$",
         "amount": 6.0
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "d27bff57-77e1-428a-9df4-fd2deb116cf6",
@@ -3833,7 +3913,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3868,7 +3948,8 @@
         "symbol": "$",
         "amount": 5.4
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "df37a0cf-d4d3-465c-b7c9-2c24f6e4708f",
@@ -3881,7 +3962,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3916,7 +3997,8 @@
         "symbol": "$",
         "amount": 5.4
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "5e0117a1-a27b-4cfa-8f1f-77d4ee562459",
@@ -3929,7 +4011,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -3964,7 +4046,8 @@
         "symbol": "$",
         "amount": 4.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "ecf301b3-30d7-4fe0-8e75-3d55add2bcb3",
@@ -3977,7 +4060,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4012,7 +4095,8 @@
         "symbol": "$",
         "amount": 4.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "43ada1f4-0b55-42fa-b081-2f2121e92e8a",
@@ -4025,7 +4109,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4060,7 +4144,8 @@
         "symbol": "$",
         "amount": 4.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "160725b4-c389-4f26-9b37-3621cb2735a5",
@@ -4073,7 +4158,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4108,7 +4193,8 @@
         "symbol": "$",
         "amount": 5.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "3fdd4f8d-3f33-4547-bce0-469275ca4f03",
@@ -4121,7 +4207,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4156,7 +4242,8 @@
         "symbol": "$",
         "amount": 7.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "e18fc8ee-7337-4f14-9df7-a24174b522aa",
@@ -4169,7 +4256,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4204,7 +4291,8 @@
         "symbol": "$",
         "amount": 7.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "97627f1b-297d-4fa4-9e53-267926bbe11d",
@@ -4217,7 +4305,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4252,7 +4340,8 @@
         "symbol": "$",
         "amount": 7.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "2f79a92f-c789-4b46-937e-17b97113b0d0",
@@ -4265,7 +4354,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4300,7 +4389,8 @@
         "symbol": "$",
         "amount": 7.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "4fe28f63-7d7d-4b4b-b548-d8c1d84b00db",
@@ -4313,7 +4403,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4348,7 +4438,8 @@
         "symbol": "$",
         "amount": 7.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "c83c45ce-3c90-4f12-8134-b255bf287fd7",
@@ -4361,7 +4452,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4396,7 +4487,8 @@
         "symbol": "$",
         "amount": 7.4
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "b886e7c2-7a80-42a7-a4c9-7f1468c0006f",
@@ -4409,7 +4501,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4444,7 +4536,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "6febba0a-872b-41f9-85d6-ae11ff42bb2f",
@@ -4457,7 +4550,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4492,7 +4585,8 @@
         "symbol": "$",
         "amount": 7.4
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "d59016ce-3f44-4b82-bb8e-c03503c151a4",
@@ -4505,7 +4599,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4540,7 +4634,8 @@
         "symbol": "$",
         "amount": 4.3
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "46ca0859-8afa-4591-b87d-6f741f8ad803",
@@ -4553,7 +4648,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4588,7 +4683,8 @@
         "symbol": "$",
         "amount": 4.3
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "1bc64cb3-1f12-403b-97da-165ba42bf783",
@@ -4601,7 +4697,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4636,7 +4732,8 @@
         "symbol": "$",
         "amount": 3.6
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "ed7cf429-2945-47e0-b74f-4d5f3ad69ce4",
@@ -4649,7 +4746,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4684,7 +4781,8 @@
         "symbol": "$",
         "amount": 3.6
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "78116eb1-86cc-49ff-bd82-8437fa5b7c0b",
@@ -4697,7 +4795,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4732,7 +4830,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "f47712f4-5d6d-4986-9781-b8a6677ccc58",
@@ -4745,7 +4844,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4780,7 +4879,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "686b0f77-6ae5-4941-99bc-aa18dce60a89",
@@ -4793,7 +4893,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4828,7 +4928,8 @@
         "symbol": "$",
         "amount": 5.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "24631ee9-cccc-49cc-9349-584f3b1e87f1",
@@ -4841,7 +4942,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4876,7 +4977,8 @@
         "symbol": "$",
         "amount": 5.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "8eaddd59-e17b-4be2-9f25-d6beefee2a65",
@@ -4889,7 +4991,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4924,7 +5026,8 @@
         "symbol": "$",
         "amount": 5.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "38f5cd32-e5e1-44c8-955e-c3725d00bc83",
@@ -4937,7 +5040,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -4972,7 +5075,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "bc24a0e5-2ab3-4ae2-ba01-3025e4d5ef15",
@@ -4985,7 +5089,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5020,7 +5124,8 @@
         "symbol": "$",
         "amount": 5.6
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "337e159b-6d23-4e5c-b23d-2859fc7d2bd6",
@@ -5033,7 +5138,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5068,7 +5173,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "388d2ad4-5ef0-47e7-8813-5cbc72bcedff",
@@ -5081,7 +5187,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5116,7 +5222,8 @@
         "symbol": "$",
         "amount": 5.6
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "4f834b10-490c-4f88-8f67-9568fd1d384a",
@@ -5129,7 +5236,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5164,7 +5271,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "ef8df953-8749-4537-b200-5ef2e6544c5c",
@@ -5177,7 +5285,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5212,7 +5320,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "86e77082-8e97-4df6-b8b5-3347d001b9c6",
@@ -5225,7 +5334,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5260,7 +5369,8 @@
         "symbol": "$",
         "amount": 4.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "c4411f61-eb5f-4bfc-929a-b8462b101ac5",
@@ -5273,7 +5383,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5308,7 +5418,8 @@
         "symbol": "$",
         "amount": 4.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "99cb0bdc-5e91-4666-8b67-f75578256a7b",
@@ -5321,7 +5432,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5356,7 +5467,8 @@
         "symbol": "$",
         "amount": 5.6
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "bfac9ecf-80fe-4dd9-a655-3d22fd32904f",
@@ -5369,7 +5481,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5404,7 +5516,8 @@
         "symbol": "$",
         "amount": 4.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "660a4827-f6d9-4b1d-a7a2-dda829667c5a",
@@ -5417,7 +5530,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5452,7 +5565,8 @@
         "symbol": "$",
         "amount": 4.3
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "c1e7ec32-734b-487a-8c29-1ddf01500fed",
@@ -5465,7 +5579,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5500,7 +5614,8 @@
         "symbol": "$",
         "amount": 5.4
       }
-    }
+    },
+    "sweet": 2
   },
   {
     "id": "5ce4383d-f0a2-4cc2-a0a3-ad5369190ae8",
@@ -5513,7 +5628,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5548,7 +5663,8 @@
         "symbol": "$",
         "amount": 5.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "68923695-a715-401d-9812-afc7e4441728",
@@ -5561,7 +5677,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5596,7 +5712,8 @@
         "symbol": "$",
         "amount": 6.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "decbcd7c-7d7e-4ff1-91c7-7e82afe1ed18",
@@ -5609,7 +5726,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5644,7 +5761,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "08c82068-5d97-4023-a553-44108e8a2c31",
@@ -5657,7 +5775,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5692,7 +5810,8 @@
         "symbol": "$",
         "amount": 7.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "4e21d672-9dfc-4012-955f-0e7ddf706354",
@@ -5705,7 +5824,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5740,7 +5859,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "8151ca7f-fe8c-4448-812b-662f446c7afd",
@@ -5753,7 +5873,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5788,7 +5908,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "a773ea25-f73f-4db2-9327-dcad7ba257ec",
@@ -5801,7 +5922,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5836,7 +5957,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 2
   },
   {
     "id": "75bcafad-febf-4d83-8af0-6cc817b48562",
@@ -5849,7 +5971,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5884,7 +6006,8 @@
         "symbol": "$",
         "amount": 4.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "0318b7ee-34b8-4efb-b80d-8c996c49a5b1",
@@ -5897,7 +6020,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -5932,7 +6055,8 @@
         "symbol": "$",
         "amount": 4.3
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "f43b8671-1415-4339-899f-09f945c57650",
@@ -5945,7 +6069,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "gulf-middle-east",
       "southeast-asia",
@@ -5979,7 +6103,8 @@
         "symbol": "$",
         "amount": 6.0
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "1104b5e5-877d-4de1-9c2c-f38aea283b93",
@@ -5992,7 +6117,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "gulf-middle-east",
       "southeast-asia",
@@ -6026,7 +6151,8 @@
         "symbol": "$",
         "amount": 6.0
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "1649c06c-005e-49c6-9dbe-e10928ecc185",
@@ -6039,7 +6165,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6074,7 +6200,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "7beb2836-9c28-46a5-8525-162b38abe634",
@@ -6087,7 +6214,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6122,7 +6249,8 @@
         "symbol": "$",
         "amount": 5.0
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "7c89549a-f04e-48e4-829c-6d44782b168a",
@@ -6135,7 +6263,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6170,7 +6298,8 @@
         "symbol": "$",
         "amount": 4.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "4b6d1b9a-29a9-41a2-9f30-8eeaa2bc7974",
@@ -6183,7 +6312,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6218,7 +6347,8 @@
         "symbol": "$",
         "amount": 4.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "31f37b4f-ca92-4a9c-b65a-a75a55545fc2",
@@ -6231,7 +6361,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6266,7 +6396,8 @@
         "symbol": "$",
         "amount": 4.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "5896ee76-35b0-4760-89c5-9010f24afb77",
@@ -6279,7 +6410,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "southeast-asia",
@@ -6313,7 +6444,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "1049a311-c0c2-4e9e-971d-35c5f9c30a6a",
@@ -6326,7 +6458,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6361,7 +6493,8 @@
         "symbol": "$",
         "amount": 4.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "dd70819c-291a-470e-9567-e92b2707cd06",
@@ -6374,7 +6507,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6409,7 +6542,8 @@
         "symbol": "$",
         "amount": 4.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "03450325-29c9-445f-a525-a6d71e1bb213",
@@ -6422,7 +6556,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6457,7 +6591,8 @@
         "symbol": "$",
         "amount": 4.3
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "8d6121e2-d753-45d7-8404-bde97c293478",
@@ -6470,7 +6605,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6505,7 +6640,8 @@
         "symbol": "$",
         "amount": 3.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "cb15c4d0-3064-41ad-bbf9-f2927220c111",
@@ -6518,7 +6654,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "southeast-asia",
@@ -6552,7 +6688,8 @@
         "symbol": "$",
         "amount": 3.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "9f44988f-de19-4e17-ab45-fc6bfbc13f37",
@@ -6565,7 +6702,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "southeast-asia",
@@ -6599,7 +6736,8 @@
         "symbol": "$",
         "amount": 4.3
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "73d7c2a5-34b9-47ea-b5de-52b030dcbc6d",
@@ -6612,7 +6750,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6647,7 +6785,8 @@
         "symbol": "$",
         "amount": 4.3
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "01487449-62d1-4771-99f4-5c69454a5423",
@@ -6660,7 +6799,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6695,7 +6834,8 @@
         "symbol": "$",
         "amount": 4.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "1e84ea87-02cd-471f-a322-0a65a4fb08ff",
@@ -6708,7 +6848,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6743,7 +6883,8 @@
         "symbol": "$",
         "amount": 2.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "96cf4165-798d-49e5-9dfb-d37ad9546ea2",
@@ -6756,7 +6897,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6791,7 +6932,8 @@
         "symbol": "$",
         "amount": 2.4
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "f7081819-0acd-4abc-a3ef-b282099c730e",
@@ -6804,7 +6946,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6839,7 +6981,8 @@
         "symbol": "$",
         "amount": 4.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "4177f657-3ad4-46e6-867b-1c7e9e72fc5e",
@@ -6852,7 +6995,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6887,7 +7030,8 @@
         "symbol": "$",
         "amount": 4.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "95c2920d-5b7d-4ee4-8326-ac391e743ab4",
@@ -6900,7 +7044,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6935,7 +7079,8 @@
         "symbol": "$",
         "amount": 6.0
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "c20e7039-63d5-4fc8-b1b8-0a70dc184082",
@@ -6948,7 +7093,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -6983,7 +7128,8 @@
         "symbol": "$",
         "amount": 3.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "45251181-4ab9-4a67-b6e8-d17baac1db0b",
@@ -6996,7 +7142,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7031,7 +7177,8 @@
         "symbol": "$",
         "amount": 2.9
       }
-    }
+    },
+    "sweet": 2
   },
   {
     "id": "760f4db6-e375-484a-9195-f289fa0ae0b3",
@@ -7044,7 +7191,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7079,7 +7226,8 @@
         "symbol": "$",
         "amount": 2.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "e5fc1730-2f2d-4db5-9b27-07a5e64e249f",
@@ -7092,7 +7240,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7127,7 +7275,8 @@
         "symbol": "$",
         "amount": 2.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "529c693d-6892-4375-b30f-ccf0729447d0",
@@ -7140,7 +7289,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7175,7 +7324,8 @@
         "symbol": "$",
         "amount": 2.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "08a98261-04a1-49b8-90db-928b4b31e0f7",
@@ -7188,7 +7338,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7223,7 +7373,8 @@
         "symbol": "$",
         "amount": 3.6
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "65c3d153-b7e5-4e81-8ea9-5d2c2d724381",
@@ -7236,7 +7387,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7271,7 +7422,8 @@
         "symbol": "$",
         "amount": 3.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "bc66b06a-0aee-4f8d-b03e-d2bf3e9de1de",
@@ -7284,7 +7436,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 1,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7319,7 +7471,8 @@
         "symbol": "$",
         "amount": 3.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "3f807356-830d-4e59-b042-87f865e88648",
@@ -7332,7 +7485,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 1,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7367,7 +7520,8 @@
         "symbol": "$",
         "amount": 3.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "dd5b34dc-676e-4a51-bd25-987bc4cde9fe",
@@ -7380,7 +7534,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7415,7 +7569,8 @@
         "symbol": "$",
         "amount": 3.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "0a28cecd-fc00-494e-a1e7-f8775343babb",
@@ -7428,7 +7583,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 1,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7463,7 +7618,8 @@
         "symbol": "$",
         "amount": 3.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "9293386f-24dc-409a-ba9c-7cd8a8e5d127",
@@ -7476,7 +7632,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7511,7 +7667,8 @@
         "symbol": "$",
         "amount": 3.8
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "6430f25b-1076-4638-bffe-0553d8177091",
@@ -7524,7 +7681,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7559,7 +7716,8 @@
         "symbol": "$",
         "amount": 3.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "7c462af5-66d2-4c32-8ba4-d10e69ffbf83",
@@ -7572,7 +7730,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7607,7 +7765,8 @@
         "symbol": "$",
         "amount": 6.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "2ff774ae-4958-4a86-a064-815a9fb785c5",
@@ -7620,7 +7779,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7655,7 +7814,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "44f91ee7-b235-4666-aac7-0bb7ffac2038",
@@ -7668,7 +7828,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7703,7 +7863,8 @@
         "symbol": "$",
         "amount": 6.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "6e744808-9345-45c1-ab6b-a075e987d7b7",
@@ -7716,7 +7877,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7751,7 +7912,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "4c6b4dfa-68a7-4be3-b414-edbea160a08a",
@@ -7764,7 +7926,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7799,7 +7961,8 @@
         "symbol": "$",
         "amount": 6.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "3812033f-2463-4ebe-a598-4f164ace75c1",
@@ -7812,7 +7975,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7847,7 +8010,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "169d9e86-5008-4732-a026-bf7b72cb6ed1",
@@ -7860,7 +8024,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7895,7 +8059,8 @@
         "symbol": "$",
         "amount": 6.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "112e391d-4316-48f3-8001-5a449515e4dc",
@@ -7908,7 +8073,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7943,7 +8108,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "d367ae81-0078-4aa4-8a37-a4b1d631dbd9",
@@ -7956,7 +8122,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -7991,7 +8157,8 @@
         "symbol": "$",
         "amount": 6.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "fd3b6f46-796d-4adc-930e-8473313ea53e",
@@ -8004,7 +8171,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8039,7 +8206,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "c0e9bb74-9c0e-4986-b360-29022fab27c1",
@@ -8052,7 +8220,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8087,7 +8255,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "82a0b226-aeeb-4fb0-a2da-95d2a6967ca6",
@@ -8100,7 +8269,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8135,7 +8304,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "fbf9a51a-4539-4e74-9306-8f6ae36feeee",
@@ -8148,7 +8318,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8183,7 +8353,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "f2b331a6-14a2-430a-a10f-15195f1d71f0",
@@ -8196,7 +8367,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8231,7 +8402,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "4b185baf-2ddc-4e0e-bd0f-1b218971088c",
@@ -8244,7 +8416,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8279,7 +8451,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "436c26ae-ba5d-4d19-abd0-6ffecbb4168e",
@@ -8292,7 +8465,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8327,7 +8500,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "6ef17684-022f-4aed-8a58-dbbb355f2bc7",
@@ -8340,7 +8514,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8375,7 +8549,8 @@
         "symbol": "$",
         "amount": 6.0
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "11ebe881-4f3e-45a2-9643-96c62b46a04a",
@@ -8388,7 +8563,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8423,7 +8598,8 @@
         "symbol": "$",
         "amount": 5.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "43d80d69-d152-4963-a410-9f119edc9b13",
@@ -8436,7 +8612,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8471,7 +8647,8 @@
         "symbol": "$",
         "amount": 5.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "4497b813-14c5-42e7-9373-9028e8e0471f",
@@ -8484,7 +8661,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8519,7 +8696,8 @@
         "symbol": "$",
         "amount": 5.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "5bd69c08-77cc-4958-95ed-b4740d5d6c29",
@@ -8532,7 +8710,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8567,7 +8745,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "6df17c6e-f9dd-4481-9f3d-ff7b99c40bc2",
@@ -8580,7 +8759,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8615,7 +8794,8 @@
         "symbol": "$",
         "amount": 5.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "828ce29f-8797-4b18-bfd4-129aa6b65e30",
@@ -8628,7 +8808,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8663,7 +8843,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "b492dac4-2020-41f8-9ec8-23f1f0fd6f3d",
@@ -8676,7 +8857,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8711,7 +8892,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "2d05a4bf-87f0-4f1f-ab66-35718f2cfbb4",
@@ -8724,7 +8906,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8759,7 +8941,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "cf8c1051-9947-4afd-895d-37a9924af839",
@@ -8772,7 +8955,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8807,7 +8990,8 @@
         "symbol": "$",
         "amount": 5.3
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "395300c9-32d4-4319-8ce1-9bdd6f86b729",
@@ -8820,7 +9004,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 1,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8855,7 +9039,8 @@
         "symbol": "$",
         "amount": 2.9
       }
-    }
+    },
+    "sweet": 2
   },
   {
     "id": "4e433469-56a6-41d1-aae5-f1e94e665f5c",
@@ -8868,7 +9053,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8903,7 +9088,8 @@
         "symbol": "$",
         "amount": 2.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "4965a3a1-e2c1-4ec9-a48a-f81870c6f3f6",
@@ -8916,7 +9102,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8951,7 +9137,8 @@
         "symbol": "$",
         "amount": 2.6
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "ae499802-0923-49a6-a3e1-049d2cb92c8f",
@@ -8964,7 +9151,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -8999,7 +9186,8 @@
         "symbol": "$",
         "amount": 2.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "908c771c-40e3-4d9a-9872-e2fa0dc171eb",
@@ -9012,7 +9200,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 1,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9047,7 +9235,8 @@
         "symbol": "$",
         "amount": 3.6
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "facd617c-0df1-4e00-a83e-a5104f919681",
@@ -9060,7 +9249,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9095,7 +9284,8 @@
         "symbol": "$",
         "amount": 3.6
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "f3364c5d-d161-417c-a418-f68b9334f75d",
@@ -9108,7 +9298,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 1,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9143,7 +9333,8 @@
         "symbol": "$",
         "amount": 3.6
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "363f4205-cf06-4f6a-a12f-2c78293c6b35",
@@ -9156,7 +9347,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9191,7 +9382,8 @@
         "symbol": "$",
         "amount": 2.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "fcd93e24-f54f-4cab-bb00-2293a4f5b623",
@@ -9204,7 +9396,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9239,7 +9431,8 @@
         "symbol": "$",
         "amount": 2.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "05f9ce0d-2927-4183-b402-6fc774c5f4b2",
@@ -9252,7 +9445,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9287,7 +9480,8 @@
         "symbol": "$",
         "amount": 2.6
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "ebecb248-6d0f-4928-af81-8b309224065c",
@@ -9300,7 +9494,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9335,7 +9529,8 @@
         "symbol": "$",
         "amount": 6.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "97f9df92-ee14-403f-8ca3-afeca47dd3e6",
@@ -9348,7 +9543,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9383,7 +9578,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "c5e746eb-1349-486d-b83f-51f2e30b16f5",
@@ -9396,7 +9592,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9431,7 +9627,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "ce71a703-5ffe-46a1-a7d3-6439b4018b45",
@@ -9444,7 +9641,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9479,7 +9676,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "5c44d33b-0a3a-4f50-8016-a5e68a5b79b7",
@@ -9492,7 +9690,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9527,7 +9725,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "6dff7fe1-3f25-44e7-ab9f-86f3cbc7ccf0",
@@ -9540,7 +9739,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9575,7 +9774,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "e745c267-ac1b-45f6-8466-89ddf2d552b9",
@@ -9588,7 +9788,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9623,7 +9823,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "5fea04b8-7460-4b49-9ba8-fce87ee652e6",
@@ -9636,7 +9837,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9671,7 +9872,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "96605b08-96c6-48bf-90ab-2e1f51c450d8",
@@ -9684,7 +9886,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9719,7 +9921,8 @@
         "symbol": "$",
         "amount": 6.0
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "7de06b23-7f75-4cfe-8012-aebe69032c33",
@@ -9732,7 +9935,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9767,7 +9970,8 @@
         "symbol": "$",
         "amount": 6.0
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "765d9d9c-ed87-400c-97ee-ec7b242355df",
@@ -9780,7 +9984,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9815,7 +10019,8 @@
         "symbol": "$",
         "amount": 5.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "649fb161-7901-4e60-9a61-659516467492",
@@ -9828,7 +10033,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9863,7 +10068,8 @@
         "symbol": "$",
         "amount": 5.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "05fe27b2-bb24-4a22-82bb-bfaac8bdc062",
@@ -9876,7 +10082,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9911,7 +10117,8 @@
         "symbol": "$",
         "amount": 5.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "4f8922da-561b-408c-818c-376f1d79f1b4",
@@ -9924,7 +10131,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -9959,7 +10166,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "845b3ea1-f792-4aaa-a778-fcd444e7aa62",
@@ -9972,7 +10180,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -10007,7 +10215,8 @@
         "symbol": "$",
         "amount": 5.7
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "ed486aba-e05d-4ca7-a90c-0823e139e3e1",
@@ -10020,7 +10229,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -10055,7 +10264,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "fb9e8a95-bfbf-488c-8ed1-34271ad780d7",
@@ -10068,7 +10278,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -10103,7 +10313,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "e1a4b2b3-c895-4bc6-82b0-0eded08acbc0",
@@ -10116,7 +10327,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -10151,7 +10362,8 @@
         "symbol": "$",
         "amount": 5.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "bc14882c-2d97-4ad5-abe5-ab1c0d2847bc",
@@ -10164,7 +10376,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -10199,7 +10411,8 @@
         "symbol": "$",
         "amount": 1.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "348712a0-8525-4067-9416-7dc9839d5aae",
@@ -10212,7 +10425,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -10247,7 +10460,8 @@
         "symbol": "$",
         "amount": 7.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "f762f0be-fcf2-4738-953a-609b1eb40f9a",
@@ -10260,7 +10474,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -10295,7 +10509,8 @@
         "symbol": "$",
         "amount": 6.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "298494cc-b31c-43a8-8951-2dbc482624c3",
@@ -10308,7 +10523,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -10343,7 +10558,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "af6e2e66-a638-4522-90d8-534dd9425ff7",
@@ -10356,7 +10572,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south"
     ],
@@ -10387,7 +10603,8 @@
         "symbol": "$",
         "amount": 6.6
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "99286c81-dc95-4d7b-b459-9b07e0f1dc8a",
@@ -10400,7 +10617,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south"
     ],
@@ -10431,7 +10648,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "db8c9e1a-f576-4eea-8e78-c1592ed0cc02",
@@ -10444,7 +10662,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south"
     ],
@@ -10475,7 +10693,8 @@
         "symbol": "$",
         "amount": 6.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "d4d86ee8-7d5c-4fed-a560-e0e0b672dbe9",
@@ -10488,7 +10707,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south"
     ],
@@ -10519,7 +10738,8 @@
         "symbol": "$",
         "amount": 6.0
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "91bf83f0-fe40-46a6-a8f2-ea8befdc3404",
@@ -10532,7 +10752,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south"
     ],
@@ -10563,7 +10783,8 @@
         "symbol": "$",
         "amount": 6.4
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "ea6fea2f-d529-4880-b07f-9da367f65db5",
@@ -10576,7 +10797,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south"
     ],
@@ -10607,7 +10828,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "0fab33bd-410b-4e2b-a6a0-1c0b2a42f6a3",
@@ -10620,7 +10842,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south"
     ],
@@ -10651,7 +10873,8 @@
         "symbol": "$",
         "amount": 6.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "74c010f0-57d5-401c-ac03-40e1b1e0646d",
@@ -10664,7 +10887,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south"
     ],
@@ -10695,7 +10918,8 @@
         "symbol": "$",
         "amount": 6.0
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "901a0df1-f038-4694-b61c-d78204851735",
@@ -10708,7 +10932,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south"
     ],
@@ -10739,7 +10963,8 @@
         "symbol": "$",
         "amount": 7.4
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "569e17b2-e45b-4b6d-8909-ba19354d26d1",
@@ -10752,7 +10977,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south"
     ],
@@ -10783,7 +11008,8 @@
         "symbol": "$",
         "amount": 6.0
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "246715fa-caaa-47a2-88ae-cdb220c0f237",
@@ -10796,7 +11022,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south"
     ],
@@ -10827,7 +11053,8 @@
         "symbol": "$",
         "amount": 14.4
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "080dc6dd-b16c-4411-a403-4e22aa8a42f7",
@@ -10840,7 +11067,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south"
     ],
@@ -10871,7 +11098,8 @@
         "symbol": "$",
         "amount": 13.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "41770d49-21e9-48d6-9dc7-65521fdb596f",
@@ -10884,7 +11112,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south"
     ],
@@ -10915,7 +11143,8 @@
         "symbol": "$",
         "amount": 14.4
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "a3ae8061-399a-4a43-9b87-d56495904579",
@@ -10928,7 +11157,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south"
     ],
@@ -10959,7 +11188,8 @@
         "symbol": "$",
         "amount": 13.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "79ef52a1-0f80-42ff-a8fd-3981ca3a5f13",
@@ -10972,7 +11202,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south"
     ],
@@ -11003,7 +11233,8 @@
         "symbol": "$",
         "amount": 13.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "705d7048-d467-4210-a6ad-2fe330775616",
@@ -11051,7 +11282,8 @@
         "symbol": "$",
         "amount": 1.9
       }
-    }
+    },
+    "sweet": 3
   },
   {
     "id": "fc682628-689c-4748-ba9b-86d5f9129759",
@@ -11099,7 +11331,8 @@
         "symbol": "$",
         "amount": 3.6
       }
-    }
+    },
+    "sweet": 3
   },
   {
     "id": "916ddd63-bb29-475a-a126-0a1d17170a5d",
@@ -11147,7 +11380,8 @@
         "symbol": "$",
         "amount": 2.4
       }
-    }
+    },
+    "sweet": 3
   },
   {
     "id": "4c039ac3-fcc0-48d0-a901-23ed34c9b729",
@@ -11195,7 +11429,8 @@
         "symbol": "$",
         "amount": 2.4
       }
-    }
+    },
+    "sweet": 3
   },
   {
     "id": "a25b5c1a-3f3a-400c-adac-144d517be4f5",
@@ -11208,7 +11443,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -11243,7 +11478,8 @@
         "symbol": "$",
         "amount": 4.3
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "4c9ca6c5-471a-4a93-b097-68fb798fd61d",
@@ -11256,7 +11492,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -11291,7 +11527,8 @@
         "symbol": "$",
         "amount": 4.3
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "9eb3374c-f255-4051-883e-ffce5d953fb7",
@@ -11304,7 +11541,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -11339,7 +11576,8 @@
         "symbol": "$",
         "amount": 3.6
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "86b80a1d-fc3c-4c44-b2bc-5bcfec19cd94",
@@ -11352,7 +11590,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -11387,7 +11625,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 2
   },
   {
     "id": "e36350c3-7e94-4fd3-a91b-f7962e0fee1e",
@@ -11400,7 +11639,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -11435,7 +11674,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 2
   },
   {
     "id": "b1dac81f-2e87-43c6-8709-57a0f8225245",
@@ -11448,7 +11688,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -11483,7 +11723,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 2
   },
   {
     "id": "9f1275ed-ffc8-475e-82c2-cb9adb07c7c1",
@@ -11496,7 +11737,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -11531,7 +11772,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 2
   },
   {
     "id": "37aa6b24-1130-4932-8cc8-16545021c545",
@@ -11544,7 +11786,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -11579,7 +11821,8 @@
         "symbol": "$",
         "amount": 4.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "87ebe5fb-ce1e-421d-ba3c-c8c40f76f0eb",
@@ -11592,7 +11835,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -11627,7 +11870,8 @@
         "symbol": "$",
         "amount": 4.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "d5b978df-104d-4936-ac01-0b629f7668e7",
@@ -11640,7 +11884,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -11675,7 +11919,8 @@
         "symbol": "$",
         "amount": 4.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "1481772e-b427-4d34-b081-bf80eb752211",
@@ -11688,7 +11933,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -11723,7 +11968,8 @@
         "symbol": "$",
         "amount": 4.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "f49f7c94-8fa1-4c09-a27a-81a3075d354e",
@@ -11736,7 +11982,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -11771,7 +12017,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "4e8e00ff-a264-4c8e-a342-7f0f8db6f9f4",
@@ -11784,7 +12031,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -11819,7 +12066,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "8918d4e2-ebe5-417e-951a-1321c83cd047",
@@ -11832,7 +12080,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -11867,7 +12115,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "3d242a7d-8317-424f-896a-3e9334eb1e0c",
@@ -11880,7 +12129,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "gulf-middle-east",
       "southeast-asia",
@@ -11914,7 +12163,8 @@
         "symbol": "$",
         "amount": 6.6
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "33957535-9004-4087-b6ed-2c4d9e7b188a",
@@ -11927,7 +12177,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -11962,7 +12212,8 @@
         "symbol": "$",
         "amount": 6.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "46d84396-b579-41ee-8a74-e91093e70012",
@@ -11975,7 +12226,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -12010,7 +12261,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "22c9d9e7-2040-43e7-a531-24a4b62090d9",
@@ -12023,7 +12275,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "gulf-middle-east",
       "southeast-asia",
@@ -12057,7 +12309,8 @@
         "symbol": "$",
         "amount": 6.6
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "b0637865-e27a-4127-a1d2-f71f06d189f6",
@@ -12070,7 +12323,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -12105,7 +12358,8 @@
         "symbol": "$",
         "amount": 8.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "31f417b9-b2eb-43f8-a3b5-9909d3c8d946",
@@ -12118,7 +12372,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "gulf-middle-east",
       "southeast-asia",
@@ -12152,7 +12406,8 @@
         "symbol": "$",
         "amount": 8.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "5b52a87e-9dbb-417d-93a0-e273c00877f7",
@@ -12165,7 +12420,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -12200,7 +12455,8 @@
         "symbol": "$",
         "amount": 6.6
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "171c4a59-fbf5-4fdb-a36c-004ab7ec98b9",
@@ -12213,7 +12469,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -12248,7 +12504,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "7655244f-d51e-4a98-9a8e-ab66f0aef7e0",
@@ -12261,7 +12518,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -12296,7 +12553,8 @@
         "symbol": "$",
         "amount": 6.5
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "d3591a0b-a208-4e47-9cf4-c07876a29e40",
@@ -12309,7 +12567,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 2,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -12344,7 +12602,8 @@
         "symbol": "$",
         "amount": 6.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "c047873d-eac4-4c6a-b3a0-12691c1107b5",
@@ -12357,7 +12616,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 1,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -12392,7 +12651,8 @@
         "symbol": "$",
         "amount": 7.4
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "6fbd02b9-3494-46e6-be8c-00c9420099a1",
@@ -12405,7 +12665,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -12440,7 +12700,8 @@
         "symbol": "$",
         "amount": 6.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "e742fc94-8122-4eb1-beb3-02a9a38db414",
@@ -12453,7 +12714,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "gulf-middle-east",
       "southeast-asia",
@@ -12487,7 +12748,8 @@
         "symbol": "$",
         "amount": 7.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "47dbbf94-58d7-46a0-87f2-6cb9d6688e86",
@@ -12500,7 +12762,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "gulf-middle-east",
       "southeast-asia",
@@ -12534,7 +12796,8 @@
         "symbol": "$",
         "amount": 7.2
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "fd02ca8a-3864-412c-95bb-bf34b3137698",
@@ -12547,7 +12810,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -12582,7 +12845,8 @@
         "symbol": "$",
         "amount": 7.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "c5c97ade-7339-40f9-981d-f1ab6c936679",
@@ -12595,7 +12859,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -12630,7 +12894,8 @@
         "symbol": "$",
         "amount": 7.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "8fd9d5fe-5e2a-4c49-9969-246c881769c0",
@@ -12643,7 +12908,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -12678,7 +12943,8 @@
         "symbol": "$",
         "amount": 7.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "724033e5-decf-4270-aa2e-e199fa018545",
@@ -12691,7 +12957,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -12726,7 +12992,8 @@
         "symbol": "$",
         "amount": 7.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "d5fe1f52-e9ec-4157-b7d1-a662bf297c89",
@@ -12739,7 +13006,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -12774,7 +13041,8 @@
         "symbol": "$",
         "amount": 7.1
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "93aed1ea-5309-474b-a736-f365f53eaef7",
@@ -12787,7 +13055,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -12822,7 +13090,8 @@
         "symbol": "$",
         "amount": 6.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "307f5b02-0b48-46a8-913e-5114975eed29",
@@ -12835,7 +13104,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -12870,7 +13139,8 @@
         "symbol": "$",
         "amount": 6.9
       }
-    }
+    },
+    "sweet": 0
   },
   {
     "id": "31f58303-97ea-494c-b6fc-55f78701d538",
@@ -12883,7 +13153,7 @@
     "images": [],
     "videos": [],
     "rating": 0,
-    "spicy": 0,
+    "spicy": 3,
     "availableRegions": [
       "india-south",
       "gulf-middle-east",
@@ -12918,6 +13188,7 @@
         "symbol": "$",
         "amount": 6.9
       }
-    }
+    },
+    "sweet": 0
   }
 ]

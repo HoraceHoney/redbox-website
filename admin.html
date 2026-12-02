@@ -3426,15 +3426,47 @@
             <input type="number" id="menu-price" required placeholder="250" class="w-full px-3 py-2 border rounded-lg">
           </div>
 
+          <!-- Spiciness (Chillies) & Sweetness (Sugarcane) Controls -->
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block font-semibold mb-1 text-slate-700">Spiciness (3 Chillies)</label>
+              <select id="menu-spicy" class="w-full px-3 py-2 border rounded-lg bg-white text-xs">
+                <option value="0">0 — No Spice</option>
+                <option value="1">1 🌶 — Mild</option>
+                <option value="2">2 🌶🌶 — Medium</option>
+                <option value="3">3 🌶🌶🌶 — Fiery Hot</option>
+              </select>
+            </div>
+            <div>
+              <label class="block font-semibold mb-1 text-slate-700">Sweetness (3 Sugarcanes)</label>
+              <select id="menu-sweet" class="w-full px-3 py-2 border rounded-lg bg-white text-xs">
+                <option value="0">0 — Not Sweet</option>
+                <option value="1">1 🎋 — Lightly Sweet</option>
+                <option value="2">2 🎋🎋 — Sweet</option>
+                <option value="3">3 🎋🎋🎋 — Rich & Sugary</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Combined Regional Availability & Multi-Currency Top-Down Slider (Connected to Branches) -->
           <div>
-            <label class="block font-semibold mb-1 text-slate-700">Regional Hub Availability</label>
-            <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
-              <div class="flex items-center justify-between pb-1.5 border-b border-slate-200 text-[11px]">
-                <span class="font-bold text-slate-600">Select Hubs Offering This Dish:</span>
-                <button type="button" onclick="toggleAllMenuModalRegions()" id="btnToggleAllMenuRegions" class="text-brand-red hover:underline font-bold text-[10px]">Select All</button>
+            <div class="flex items-center justify-between mb-1.5">
+              <div>
+                <label class="block font-semibold text-slate-700">Regional Availability & Multi-Currency Pricing</label>
+                <span class="text-[10px] text-slate-400">Connected to Branches · New branch regions appear automatically</span>
               </div>
-              <div id="modal-menu-regions-container" class="grid grid-cols-2 gap-2 text-[11px]">
-                <!-- Populated dynamically by renderMenuModalRegions() -->
+              <button type="button" onclick="toggleAllMenuModalRegions()" id="btnToggleAllMenuRegions" class="text-brand-red hover:underline font-bold text-[10px] cursor-pointer">Select All</button>
+            </div>
+            <div id="unified-region-price-slider-box" class="p-2.5 bg-slate-50 border border-slate-200 rounded-xl flex items-stretch gap-2.5">
+              <!-- Top-Down Vertical Slider Rail -->
+              <div class="flex flex-col items-center justify-between py-2 px-1 bg-white border border-slate-200 rounded-lg shrink-0 select-none" title="Slide top-to-bottom to jump between regions">
+                <span class="text-[9px] font-bold text-slate-400">▲</span>
+                <input type="range" id="modalRegionVerticalSlider" min="0" max="4" step="1" value="0" oninput="onModalRegionSliderSlide(this.value)" style="writing-mode: vertical-lr; width: 16px; height: 150px; accent-color: #D9232D; cursor: ns-resize;" aria-label="Top-down region and currency slider">
+                <span class="text-[9px] font-bold text-slate-400">▼</span>
+              </div>
+              <!-- Scrollable Top-Down Region + Currency Price Rows -->
+              <div id="modal-menu-regions-container" class="flex-1 space-y-1.5 max-h-52 overflow-y-auto pr-1 text-xs">
+                <!-- Populated dynamically by renderUnifiedRegionPriceSlider() -->
               </div>
             </div>
           </div>
@@ -4859,6 +4891,24 @@
       "us-east": { label: "US East Coast", continent: "North America", country: "United States", currency: "USD", symbol: "$" }
     };
 
+    const COUNTRY_CURRENCY_MAP = {
+      'japan': { currency: 'JPY', symbol: '¥' },
+      'australia': { currency: 'AUD', symbol: 'A$' },
+      'canada': { currency: 'CAD', symbol: 'C$' },
+      'germany': { currency: 'EUR', symbol: '€' },
+      'france': { currency: 'EUR', symbol: '€' },
+      'italy': { currency: 'EUR', symbol: '€' },
+      'spain': { currency: 'EUR', symbol: '€' },
+      'saudi arabia': { currency: 'SAR', symbol: 'SAR' },
+      'qatar': { currency: 'QAR', symbol: 'QAR' },
+      'oman': { currency: 'OMR', symbol: 'OMR' },
+      'kuwait': { currency: 'KWD', symbol: 'KWD' },
+      'bahrain': { currency: 'BHD', symbol: 'BHD' },
+      'sri lanka': { currency: 'LKR', symbol: 'Rs ' },
+      'thailand': { currency: 'THB', symbol: '฿' },
+      'indonesia': { currency: 'IDR', symbol: 'Rp' }
+    };
+
     // Dynamically expand Regional Hubs for any new country/location added to branches
     function getAllMenuHubs() {
       const hubs = { ...MENU_HUBS_DEF };
@@ -4874,12 +4924,14 @@
         });
         if (!isCovered) {
           const slug = countryLower.replace(/[^a-z0-9]+/g, '-');
+          const curr = COUNTRY_CURRENCY_MAP[countryLower] || { currency: 'USD', symbol: '$' };
           hubs[slug] = {
             label: `${country} Hub`,
             continent: b.continent || 'Global',
             country: country,
-            currency: 'USD',
-            symbol: '$'
+            currency: curr.currency,
+            symbol: curr.symbol,
+            isBranchAdded: true
           };
         }
       });
@@ -5250,14 +5302,33 @@
           }).join('') + `</div>`;
         }
 
-        // Price formatting with regional contextual price if selected
+        // Price formatting with multi-currency regional prices
         let priceHtml = `<div class="font-bold text-slate-900">₹${m.price || 249}</div>`;
         if (menuSelectedHub !== 'All' && m.regionalPricing && m.regionalPricing[menuSelectedHub]) {
           const rp = m.regionalPricing[menuSelectedHub];
           priceHtml += `<div class="text-[10px] font-semibold text-emerald-700 font-mono">${rp.symbol}${rp.amount} (${rp.currency})</div>`;
+        } else if (m.regionalPricing) {
+          const altCurrencies = ['gulf-middle-east', 'southeast-asia', 'uk-europe', 'us-east']
+            .filter(k => m.regionalPricing[k])
+            .map(k => {
+              const rp = m.regionalPricing[k];
+              const sym = rp.symbol === 'AED' ? 'AED ' : rp.symbol;
+              return `${sym}${rp.amount}`;
+            }).join(' · ');
+          if (altCurrencies) {
+            priceHtml += `<div class="text-[9px] text-slate-400 font-mono mt-0.5 leading-tight">${altCurrencies}</div>`;
+          }
         }
 
-        const spicyBadge = (m.spicy && m.spicy > 0) ? `<span class="text-orange-500 font-bold ml-1" title="Spicy">🌶️</span>` : '';
+        const spiceLvl = Math.max(0, Math.min(3, Number(m.spicy) || 0));
+        const spiceText = ['No Spice', 'Mild', 'Medium', 'Fiery'][spiceLvl];
+        const spicyBadge = spiceLvl > 0
+          ? `<span class="inline-flex items-center gap-0.5 ml-1.5 text-[10px] font-bold text-brand-red" title="${spiceText} (${spiceLvl}/3 Chillies)">${'🌶️'.repeat(spiceLvl)}</span>`
+          : '';
+        const sweetLvl = Math.max(0, Math.min(3, Number(m.sweet) || 0));
+        const sweetBadge = sweetLvl > 0
+          ? `<span class="inline-flex items-center gap-0.5 ml-1 text-[10px] font-bold text-emerald-700" title="Sweetness (${sweetLvl}/3 Sugarcane)">${'🎋'.repeat(sweetLvl)}</span>`
+          : '';
 
         const dishImg = m.image || getCategoryDishImage(m.category, m.food_type);
         const tr = document.createElement('tr');
@@ -5281,7 +5352,7 @@
               <span class="w-4 h-4 flex-shrink-0 flex items-center justify-center border ${isVeg ? 'border-emerald-600' : 'border-red-600'} rounded p-0.5 bg-white" title="${isVeg ? 'Vegetarian' : 'Non-Vegetarian'}">
                 <span class="w-2 h-2 rounded-full ${isVeg ? 'bg-emerald-600' : 'bg-red-600'}"></span>
               </span>
-              <span class="font-bold text-slate-900 text-xs">${m.name || m.dish_name || 'RedBox Special'}${spicyBadge}</span>
+              <span class="font-bold text-slate-900 text-xs">${m.name || m.dish_name || 'RedBox Special'}${spicyBadge}${sweetBadge}</span>
             </div>
             ${m.id ? `<span class="text-[9px] font-mono text-slate-400 pl-6 block truncate max-w-[180px]">${m.id}</span>` : ''}
           </td>
@@ -5671,33 +5742,95 @@ function renderCareersCards() {
       }
     }
 
-    // Dynamic Menu Regional Checkboxes Rendering
-    function renderMenuModalRegions(activeRegions = []) {
+    // Unified Top-Down Regional Availability & Multi-Currency Pricing Slider
+    function renderUnifiedRegionPriceSlider(dish = null) {
       const container = document.getElementById('modal-menu-regions-container');
+      const vSlider = document.getElementById('modalRegionVerticalSlider');
       if (!container) return;
+
       const allHubs = getAllMenuHubs();
       const hubEntries = Object.entries(allHubs);
       const btn = document.getElementById('btnToggleAllMenuRegions');
       if (btn) btn.innerText = `Select All (${hubEntries.length} Hubs)`;
 
-      const isSelectAll = activeRegions.length === 0 || activeRegions.includes('all') || activeRegions.length >= hubEntries.length;
+      if (vSlider) {
+        vSlider.min = 0;
+        vSlider.max = Math.max(0, hubEntries.length - 1);
+        vSlider.value = 0;
+      }
 
-      container.innerHTML = hubEntries.map(([slug, def]) => {
+      const activeRegions = (dish && Array.isArray(dish.availableRegions) && dish.availableRegions.length > 0)
+        ? dish.availableRegions
+        : Object.keys(allHubs);
+      const isSelectAll = activeRegions.length === 0 || activeRegions.includes('all') || activeRegions.length >= hubEntries.length;
+      const rp = (dish && dish.regionalPricing) ? dish.regionalPricing : {};
+      const baseInr = (dish && dish.price) ? Number(dish.price) : 249;
+
+      container.innerHTML = hubEntries.map(([slug, def], idx) => {
         const isChecked = isSelectAll || activeRegions.includes(slug);
+        const existingAmt = rp[slug] ? rp[slug].amount : (slug === 'india-south' ? baseInr : '');
+        const symLabel = def.symbol ? def.symbol.trim() : def.currency;
+        const newTag = def.isBranchAdded ? `<span class="px-1.5 py-0.2 rounded bg-emerald-100 text-emerald-700 font-bold text-[9px] ml-1">New</span>` : '';
+
         return `
-          <label class="flex items-center gap-2 cursor-pointer p-1 rounded hover:bg-white transition">
-            <input type="checkbox" value="${slug}" class="rounded text-brand-red focus:ring-brand-red menu-reg-checkbox" ${isChecked ? 'checked' : ''}>
-            <span class="font-medium text-slate-700">${def.label}</span>
-          </label>
+          <div id="region-slider-row-${idx}" onclick="highlightRegionSliderRow(${idx})" class="region-slider-row flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-lg border ${idx === 0 ? 'border-brand-red/50 bg-red-50/40' : 'border-slate-200 bg-white'} transition">
+            <label class="flex items-center gap-2 cursor-pointer min-w-0 flex-1">
+              <input type="checkbox" value="${slug}" onchange="onRegionRowCheckboxChange(this, ${idx})" class="rounded text-brand-red focus:ring-brand-red menu-reg-checkbox" ${isChecked ? 'checked' : ''}>
+              <span class="font-semibold text-slate-800 text-[11px] truncate">${def.label}</span>${newTag}
+            </label>
+            <div class="flex items-center gap-1 shrink-0">
+              <span class="text-[10px] font-bold text-slate-500 font-mono w-10 text-right">${symLabel}</span>
+              <input type="number" step="0.1" data-region-slug="${slug}" id="menu-region-price-${slug}" value="${existingAmt}" placeholder="${slug === 'india-south' ? baseInr : '0.0'}" ${isChecked ? '' : 'disabled'} class="w-20 px-2 py-1 border border-slate-200 rounded-md text-xs font-mono bg-white focus:outline-none focus:ring-1 focus:ring-brand-red ${isChecked ? '' : 'opacity-45 bg-slate-100'}">
+            </div>
+          </div>
         `;
       }).join('');
+    }
+
+    function onModalRegionSliderSlide(idxStr) {
+      const idx = parseInt(idxStr, 10) || 0;
+      highlightRegionSliderRow(idx, true);
+    }
+
+    function highlightRegionSliderRow(idx, shouldScroll = false) {
+      const vSlider = document.getElementById('modalRegionVerticalSlider');
+      if (vSlider && Number(vSlider.value) !== idx) vSlider.value = idx;
+
+      document.querySelectorAll('.region-slider-row').forEach((el, i) => {
+        if (i === idx) {
+          el.classList.add('border-brand-red/50', 'bg-red-50/40');
+          el.classList.remove('border-slate-200', 'bg-white');
+          if (shouldScroll) {
+            el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+        } else {
+          el.classList.remove('border-brand-red/50', 'bg-red-50/40');
+          el.classList.add('border-slate-200', 'bg-white');
+        }
+      });
+    }
+
+    function onRegionRowCheckboxChange(cb, idx) {
+      const slug = cb.value;
+      const priceInput = document.getElementById(`menu-region-price-${slug}`);
+      if (priceInput) {
+        priceInput.disabled = !cb.checked;
+        if (cb.checked) {
+          priceInput.classList.remove('opacity-45', 'bg-slate-100');
+        } else {
+          priceInput.classList.add('opacity-45', 'bg-slate-100');
+        }
+      }
     }
 
     // Menu Modal Handlers
     function toggleAllMenuModalRegions() {
       const cbs = document.querySelectorAll('.menu-reg-checkbox');
       const allChecked = Array.from(cbs).every(cb => cb.checked);
-      cbs.forEach(cb => cb.checked = !allChecked);
+      cbs.forEach((cb, idx) => {
+        cb.checked = !allChecked;
+        onRegionRowCheckboxChange(cb, idx);
+      });
       const btn = document.getElementById('btnToggleAllMenuRegions');
       if (btn) btn.innerText = !allChecked ? "Deselect All" : `Select All (${cbs.length} Hubs)`;
     }
@@ -5713,23 +5846,23 @@ function renderCareersCards() {
         document.getElementById('menu-cat').value = m.category || m.category_name || '';
         document.getElementById('menu-diet').value = (m.food_type === 'veg' || m.dietary_type === 'Veg' || m.is_veg === true) ? 'Veg' : 'Non-Veg';
         document.getElementById('menu-price').value = m.price || 249;
+        document.getElementById('menu-spicy').value = String(m.spicy || 0);
+        document.getElementById('menu-sweet').value = String(m.sweet || 0);
         document.getElementById('menu-desc').value = m.description || '';
         const dishImg = m.image || getCategoryDishImage(m.category, m.food_type);
         document.getElementById('menu-image-url').value = m.image || '';
         updateMenuImagePreview(dishImg);
 
-        const activeRegs = Array.isArray(m.availableRegions) && m.availableRegions.length > 0
-          ? m.availableRegions
-          : Object.keys(getAllMenuHubs());
-
-        renderMenuModalRegions(activeRegs);
+        renderUnifiedRegionPriceSlider(m);
       } else {
         document.getElementById('modal-menu-title').innerText = "Add Menu Dish";
         document.getElementById('form-menu').reset();
         document.getElementById('menu-item-id').value = '';
+        document.getElementById('menu-spicy').value = '2';
+        document.getElementById('menu-sweet').value = '0';
         document.getElementById('menu-image-url').value = '';
         updateMenuImagePreview('assets/images/img-01.png');
-        renderMenuModalRegions(Object.keys(getAllMenuHubs()));
+        renderUnifiedRegionPriceSlider(null);
       }
     }
 
@@ -5742,8 +5875,29 @@ function renderCareersCards() {
       const id = document.getElementById('menu-item-id').value;
       const cbs = document.querySelectorAll('.menu-reg-checkbox:checked');
       const selRegions = Array.from(cbs).map(cb => cb.value);
-      const allHubKeys = Object.keys(getAllMenuHubs());
+      const allHubs = getAllMenuHubs();
+      const allHubKeys = Object.keys(allHubs);
       const finalRegions = selRegions.length > 0 ? selRegions : allHubKeys;
+
+      const basePrice = parseInt(document.getElementById('menu-price').value, 10) || 249;
+      const regionalPricing = {};
+      Object.entries(allHubs).forEach(([slug, def]) => {
+        const inputEl = document.getElementById(`menu-region-price-${slug}`);
+        const val = inputEl ? parseFloat(inputEl.value) : NaN;
+        let amount = !isNaN(val) ? val : basePrice;
+        if (isNaN(val)) {
+          if (slug === 'gulf-middle-east') amount = Math.round((basePrice * 0.088) * 10) / 10;
+          else if (slug === 'southeast-asia') amount = Math.round((basePrice * 0.032) * 10) / 10;
+          else if (slug === 'uk-europe') amount = Math.round((basePrice * 0.019) * 10) / 10;
+          else if (slug === 'us-east') amount = Math.round((basePrice * 0.024) * 10) / 10;
+          else if (slug !== 'india-south') amount = Math.round((basePrice * 0.024) * 10) / 10;
+        }
+        regionalPricing[slug] = {
+          currency: def.currency || 'USD',
+          symbol: (def.symbol || '$').trim(),
+          amount: amount
+        };
+      });
 
       const imgVal = document.getElementById('menu-image-url').value.trim();
       const mData = {
@@ -5752,7 +5906,10 @@ function renderCareersCards() {
         dietary_type: document.getElementById('menu-diet').value,
         food_type: document.getElementById('menu-diet').value === 'Veg' ? 'veg' : 'non-veg',
         is_veg: document.getElementById('menu-diet').value === 'Veg',
-        price: parseInt(document.getElementById('menu-price').value) || 249,
+        price: basePrice,
+        spicy: parseInt(document.getElementById('menu-spicy').value, 10) || 0,
+        sweet: parseInt(document.getElementById('menu-sweet').value, 10) || 0,
+        regionalPricing: regionalPricing,
         description: document.getElementById('menu-desc').value.trim(),
         image: imgVal || null,
         availableRegions: finalRegions,

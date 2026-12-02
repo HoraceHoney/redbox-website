@@ -390,6 +390,44 @@
               </div>
             </div>
 
+            <!-- Currency & Regional Market Selector -->
+            <div class="pt-3 border-t border-zinc-100">
+              <label class="block text-[10px] font-extrabold text-zinc-400 uppercase tracking-wider mb-1.5">Currency & Regional Pricing</label>
+              <select id="menuFilterHub" onchange="onMenuHubChange(this.value)" class="w-full px-3 py-2 text-xs font-semibold bg-zinc-50 border border-zinc-200 rounded-xl text-zinc-800 focus:bg-white focus:outline-none focus:border-brand-red transition-all cursor-pointer">
+                <option value="All">India Default (₹ INR) + All Prices</option>
+                <option value="india-south">India (₹ INR)</option>
+                <option value="gulf-middle-east">Gulf & Middle East (AED)</option>
+                <option value="southeast-asia">Southeast Asia (S$ SGD)</option>
+                <option value="uk-europe">UK & Europe (£ GBP)</option>
+                <option value="us-east">US East Coast ($ USD)</option>
+              </select>
+            </div>
+
+            <!-- Bipolar Sweetness & Spiciness Slider (All in Middle, Sugarcane Left, Chilli Right) -->
+            <div class="pt-3 border-t border-zinc-100">
+              <div class="flex items-center justify-between mb-2">
+                <label class="block text-[10px] font-extrabold text-zinc-400 uppercase tracking-wider">Sweetness & Spiciness</label>
+                <span id="tasteSliderBadge" class="px-2 py-0.5 rounded-full bg-zinc-100 text-zinc-700 text-[10px] font-bold">All Dishes</span>
+              </div>
+              <!-- Prominent Icons on Top of Filter Bar (Both Sides + Centered All) -->
+              <div class="flex items-center justify-between px-0.5 mb-1.5">
+                <button type="button" onclick="setTasteBalanceFilter(-3)" class="p-1 rounded-lg hover:bg-emerald-50 transition cursor-pointer" title="Filter Sweet / Sugary">
+                  <img src="assets/images/sugarcane.png" alt="Sweetness" class="w-7 h-7 object-contain drop-shadow-xs hover:scale-110 transition-transform">
+                </button>
+                <button type="button" onclick="setTasteBalanceFilter(0)" class="taste-tick-btn px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-zinc-900 text-white shadow-2xs cursor-pointer transition" data-val="0" title="Show All Dishes">ALL</button>
+                <button type="button" onclick="setTasteBalanceFilter(3)" class="p-1 rounded-lg hover:bg-red-50 transition cursor-pointer" title="Filter Spicy / Fiery">
+                  <img src="assets/images/chilli-red.png" alt="Spiciness" class="w-7 h-7 object-contain drop-shadow-xs hover:scale-110 transition-transform">
+                </button>
+              </div>
+              <div class="px-1">
+                <input type="range" id="tasteBalanceSlider" min="-3" max="3" step="1" value="0" oninput="setTasteBalanceFilter(this.value)" class="taste-bipolar-slider" aria-label="Filter by sweetness on left or spiciness on right">
+              </div>
+              <div class="flex items-center justify-between text-[9px] font-semibold text-zinc-400 mt-1 px-0.5">
+                <span>← Sweeter</span>
+                <span>Spicier →</span>
+              </div>
+            </div>
+
             <!-- Major Categories (Vertical List with real-time count badges) -->
             <div>
               <div class="flex items-center justify-between mb-2">

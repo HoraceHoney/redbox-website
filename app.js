@@ -740,10 +740,114 @@ function onMenuCountryChange(val) {
   renderMenuItems();
 }
 
+let activeTasteBalance = 0; // -3..-1 = sweet level 3..1, 0 = All, 1..3 = spicy level 1..3
+
 function onMenuHubChange(val) {
   activeHub = val;
   displayedMenuLimit = 12;
+  const hubSelect = document.getElementById('menuFilterHub');
+  if (hubSelect && hubSelect.value !== val) hubSelect.value = val;
   renderMenuItems();
+}
+
+function setTasteBalanceFilter(val) {
+  const num = Math.max(-3, Math.min(3, parseInt(val, 10) || 0));
+  activeTasteBalance = num;
+  displayedMenuLimit = 12;
+
+  const slider = document.getElementById('tasteBalanceSlider');
+  if (slider && Number(slider.value) !== num) slider.value = num;
+
+  const badge = document.getElementById('tasteSliderBadge');
+  if (badge) {
+    if (num === 0) {
+      badge.textContent = 'All Dishes';
+      badge.className = 'px-2 py-0.5 rounded-full bg-zinc-100 text-zinc-700 text-[10px] font-bold';
+    } else if (num > 0) {
+      const spiceNames = { 1: '1🌶 Mild', 2: '2🌶 Medium', 3: '3🌶 Fiery' };
+      badge.textContent = spiceNames[num];
+      badge.className = 'px-2 py-0.5 rounded-full bg-red-50 text-brand-red border border-red-200 text-[10px] font-bold';
+    } else {
+      const sweetNames = { '-1': '1🎋 Light Sweet', '-2': '2🎋 Sweet', '-3': '3🎋 Sugary' };
+      badge.textContent = sweetNames[String(num)];
+      badge.className = 'px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold';
+    }
+  }
+
+  document.querySelectorAll('.taste-tick-btn').forEach(btn => {
+    const bVal = parseInt(btn.getAttribute('data-val'), 10);
+    if (bVal === num) {
+      btn.classList.add('bg-zinc-900', 'text-white', 'shadow-2xs');
+      btn.style.backgroundColor = '#18181B';
+      btn.style.color = '#FFFFFF';
+    } else {
+      btn.classList.remove('bg-zinc-900', 'text-white', 'shadow-2xs');
+      btn.style.backgroundColor = '';
+      btn.style.color = '';
+    }
+  });
+
+  renderMenuItems();
+}
+window.setTasteBalanceFilter = setTasteBalanceFilter;
+
+// Render Horizontal Sweeping Flame behind Exact Chilli Count (1-3) & White Sugar-Dust behind Sugarcane (1-3)
+function renderSpiceIndicator(spicyLevel = 0, sweetLevel = 0) {
+  const sLvl = Math.max(0, Math.min(3, Number(spicyLevel) || 0));
+  const swLvl = Math.max(0, Math.min(3, Number(sweetLevel) || 0));
+
+  let html = '';
+
+  if (sLvl > 0) {
+    const labels = ['', 'Mild', 'Medium', 'Fiery Hot'];
+    const chillies = Array.from({ length: sLvl }, () =>
+      `<img src="assets/images/chilli-red.png" alt="Chilli" class="w-3.5 h-3.5 object-contain drop-shadow-[0_1px_2px_rgba(0,0,0,0.75)]" aria-hidden="true">`
+    ).join('');
+
+    html += `
+      <div class="spice-fire-wrap" title="Spiciness: ${labels[sLvl]} (${sLvl}/3 Chillies)">
+        <img src="assets/images/flame-streak.png" alt="" class="spice-flame-bg" aria-hidden="true">
+        <div class="chilli-row -space-x-0.5">${chillies}</div>
+      </div>
+    `;
+  }
+
+  if (swLvl > 0) {
+    const sweetLabels = ['', 'Lightly Sweet', 'Sweet', 'Rich & Sugary'];
+    const canes = Array.from({ length: swLvl }, () =>
+      `<img src="assets/images/sugarcane.png" alt="Sugarcane" class="w-3.5 h-3.5 object-contain drop-shadow-[0_1px_2px_rgba(0,0,0,0.65)]" aria-hidden="true">`
+    ).join('');
+
+    html += `
+      <div class="sweet-aura-wrap" title="Sweetness: ${sweetLabels[swLvl]} (${swLvl}/3 Sugarcane)">
+        <img src="assets/images/sugar-dust.png" alt="" class="sweet-sugar-bg" aria-hidden="true">
+        <div class="sugarcane-row -space-x-0.5">${canes}</div>
+      </div>
+    `;
+  }
+
+  return html;
+}
+
+// Render compact multi-currency price pills for a dish
+function renderMultiCurrencyStrip(dish, currentHub = 'All') {
+  if (!dish || !dish.regionalPricing) return '';
+  const order = ['india-south', 'gulf-middle-east', 'southeast-asia', 'uk-europe', 'us-east'];
+  const activeKey = (currentHub && currentHub !== 'All' && dish.regionalPricing[currentHub]) ? currentHub : 'india-south';
+  const pills = order
+    .filter(k => k !== activeKey && dish.regionalPricing[k])
+    .map(k => {
+      const rp = dish.regionalPricing[k];
+      const sym = rp.symbol === 'AED' ? 'AED ' : rp.symbol;
+      return `<button type="button" onclick="onMenuHubChange('${k}')" title="Switch menu currency to ${rp.currency}" class="px-1.5 py-0.5 rounded-md bg-zinc-100 hover:bg-red-50 hover:text-brand-red text-zinc-600 font-mono text-[10px] font-semibold transition cursor-pointer">${sym}${rp.amount}</button>`;
+    });
+  if (pills.length === 0) return '';
+  return `
+    <div class="flex items-center flex-wrap gap-1 pt-1.5">
+      <span class="text-[9px] font-heading font-bold uppercase tracking-wider text-zinc-400 mr-0.5">Also:</span>
+      ${pills.join('')}
+    </div>
+  `;
 }
 
 function onWebsiteMenuSearch() {
@@ -756,6 +860,7 @@ function onWebsiteMenuSearch() {
 function resetWebsiteMenuFilters() {
   activeMajorCategory = 'All';
   activeFoodType = 'all';
+  activeTasteBalance = 0;
   activeContinent = 'All';
   activeCountry = 'All';
   activeHub = 'All';
@@ -764,6 +869,8 @@ function resetWebsiteMenuFilters() {
 
   const searchInput = document.getElementById('menuSearchInput');
   if (searchInput) searchInput.value = '';
+  const hubSelect = document.getElementById('menuFilterHub');
+  if (hubSelect) hubSelect.value = 'All';
 
   document.querySelectorAll('.food-filter-btn').forEach(btn => {
     btn.classList.remove('bg-white', 'text-zinc-900', 'shadow-sm');
@@ -774,6 +881,21 @@ function resetWebsiteMenuFilters() {
     btnAll.classList.add('bg-white', 'text-zinc-900', 'shadow-sm');
     btnAll.classList.remove('text-zinc-600');
   }
+
+  const slider = document.getElementById('tasteBalanceSlider');
+  if (slider) slider.value = 0;
+  const badge = document.getElementById('tasteSliderBadge');
+  if (badge) {
+    badge.textContent = 'All Dishes';
+    badge.className = 'px-2 py-0.5 rounded-full bg-zinc-100 text-zinc-700 text-[10px] font-bold';
+  }
+  document.querySelectorAll('.taste-tick-btn').forEach(btn => {
+    if (parseInt(btn.getAttribute('data-val'), 10) === 0) {
+      btn.classList.add('bg-zinc-900', 'text-white', 'shadow-2xs');
+    } else {
+      btn.classList.remove('bg-zinc-900', 'text-white', 'shadow-2xs');
+    }
+  });
 
   renderWebsiteMajorCategories();
   populateWebsiteContinentFilter();
@@ -825,6 +947,13 @@ function updateWebsiteBreadcrumbs() {
   if (activeCountry !== 'All') pills.push(`${activeCountry}`);
   if (activeHub !== 'All') pills.push(`${MENU_HUBS_DEF[activeHub]?.label || activeHub}`);
   if (activeFoodType !== 'all') pills.push(activeFoodType === 'veg' ? 'Veg' : 'Non-Veg');
+  if (activeTasteBalance > 0) {
+    const spiceLabels = { 1: '1🌶 Mild', 2: '2🌶 Medium', 3: '3🌶 Fiery' };
+    pills.push(spiceLabels[activeTasteBalance] || `${activeTasteBalance}🌶`);
+  } else if (activeTasteBalance < 0) {
+    const sweetLabels = { '-1': '1🎋 Light Sweet', '-2': '2🎋 Sweet', '-3': '3🎋 Sugary' };
+    pills.push(sweetLabels[String(activeTasteBalance)] || `${Math.abs(activeTasteBalance)}🎋`);
+  }
 
   if (pills.length === 0) {
     container.innerHTML = `
@@ -873,12 +1002,19 @@ function renderMenuItems() {
       if (!haystack.includes(menuSearchQuery)) return false;
     }
 
+    // 3b. Bipolar Taste Filter (-3..-1 = sweet 3..1, 0 = All, 1..3 = spicy 1..3)
+    if (activeTasteBalance > 0) {
+      if ((Number(item.spicy) || 0) !== activeTasteBalance) return false;
+    } else if (activeTasteBalance < 0) {
+      if ((Number(item.sweet) || 0) !== Math.abs(activeTasteBalance)) return false;
+    }
+
     const regs = Array.isArray(item.availableRegions) && item.availableRegions.length > 0 
       ? item.availableRegions 
       : ["india-south", "gulf-middle-east", "southeast-asia", "uk-europe", "us-east"];
 
-    // Branch context / Nearby Hub Filter (Only filters if user is verified and NOT out of zone)
-    if (typeof userFulfillment !== 'undefined' && userFulfillment.isVerified && userFulfillment.nearestBranch && !userFulfillment.isOutOfZone) {
+    // Branch context / Nearby Hub Filter (Only filters if user is verified, NOT out of zone, and browsing default 'All' hub)
+    if (activeHub === 'All' && typeof userFulfillment !== 'undefined' && userFulfillment.isVerified && userFulfillment.nearestBranch && !userFulfillment.isOutOfZone) {
       const branchRegion = userFulfillment.nearestBranch.menuRegion;
       if (branchRegion && !regs.includes(branchRegion)) return false;
     }
@@ -957,8 +1093,11 @@ function renderMenuItems() {
     let priceDisplay = `₹ ${dish.price}`;
     if (activeHub !== 'All' && dish.regionalPricing && dish.regionalPricing[activeHub]) {
       const rp = dish.regionalPricing[activeHub];
-      priceDisplay = `${rp.symbol}${rp.amount} <span class="text-[10px] text-zinc-400 font-mono">${rp.currency}</span>`;
+      const sym = rp.symbol === 'AED' ? 'AED ' : rp.symbol;
+      priceDisplay = `${sym}${rp.amount} <span class="text-[10px] text-zinc-400 font-mono">${rp.currency}</span>`;
     }
+
+    const spiceBadgeHtml = renderSpiceIndicator(dish.spicy, dish.sweet);
 
     return `
       <div class="food-card bg-white rounded-3xl overflow-hidden border border-zinc-200/80 shadow-sm hover:shadow-xl hover:border-brand-red/30 transition-all duration-300 group flex flex-col justify-between">
@@ -976,6 +1115,11 @@ function renderMenuItems() {
               </span>
             </div>
 
+            <!-- Bottom-Left Flavour Overlay (Chillies / Sugarcane) -->
+            <div class="absolute bottom-3 left-3 flex items-center gap-1.5">
+              ${spiceBadgeHtml}
+            </div>
+
             <!-- Price Badge Overlay on Image -->
             <div class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-white/95 backdrop-blur-xs shadow-md border border-zinc-200 flex items-center gap-1">
               <span class="font-mono font-bold text-brand-red text-base sm:text-lg tracking-tight price-val">${priceDisplay}</span>
@@ -984,8 +1128,8 @@ function renderMenuItems() {
 
           <!-- Product Details Below Image -->
           <div class="p-5 space-y-2">
-            <div class="flex items-center justify-between text-[11px] text-zinc-400 font-medium">
-              <span>${dish.category || ''}</span>
+            <div class="flex items-center justify-between text-[11px] text-zinc-400 font-medium gap-2">
+              <span class="truncate">${dish.category || ''}</span>
               <span class="text-brand-gold font-bold uppercase tracking-wider flex items-center gap-1">
                 Fresh Wok Toss
               </span>
@@ -3580,6 +3724,14 @@ function renderFeaturedDishes() {
         const savingsAmount = (dish.originalPrice && dish.originalPrice > dish.price) ? (dish.originalPrice - dish.price) : 0;
         const discountLabel = dish.discountPercent ? `${dish.discountPercent}% OFF` : (savingsAmount > 0 ? `SAVE ₹${savingsAmount}` : tagText);
 
+        // Lookup matching menuData item for spice if not directly present
+        const matchedMenuDish = (typeof menuData !== 'undefined' && Array.isArray(menuData))
+          ? menuData.find(m => (m.name || '').toLowerCase() === (dish.name || '').toLowerCase())
+          : null;
+        const spiceLvl = (dish.spicy !== undefined) ? dish.spicy : (matchedMenuDish ? matchedMenuDish.spicy : 2);
+        const sweetLvl = (dish.sweet !== undefined) ? dish.sweet : (matchedMenuDish ? matchedMenuDish.sweet : 0);
+        const spiceBadgeHtml = renderSpiceIndicator(spiceLvl, sweetLvl);
+
         return `
           <div class="food-card bg-white rounded-3xl overflow-hidden border border-zinc-200/80 shadow-sm hover:shadow-xl hover:border-brand-red/30 transition-all duration-300 group flex flex-col justify-between">
             <div>
@@ -3596,7 +3748,8 @@ function renderFeaturedDishes() {
                   </span>
                 </div>
 
-                <div class="absolute top-3 right-3 flex items-center gap-1">
+                <!-- Top-Right Tag -->
+                <div class="absolute top-3 right-3 flex flex-col items-end gap-1.5">
                   ${hasDiscount ? `
                     <span class="px-2.5 py-1 text-[10px] font-heading font-extrabold bg-red-600 text-white rounded-full uppercase tracking-wider shadow-sm animate-pulse">
                       ${discountLabel}
@@ -3606,6 +3759,11 @@ function renderFeaturedDishes() {
                       ${tagText}
                     </span>
                   `}
+                </div>
+
+                <!-- Bottom-Left Flavour Overlay (Chillies / Sugarcane) -->
+                <div class="absolute bottom-3 left-3 flex items-center gap-1.5">
+                  ${spiceBadgeHtml}
                 </div>
 
                 <!-- Price Badge on Image -->
@@ -3619,8 +3777,8 @@ function renderFeaturedDishes() {
 
               <!-- Product Details Below Image -->
               <div class="p-5 space-y-2">
-                <div class="flex items-center justify-between text-[11px] text-zinc-400 font-medium">
-                  <span class="uppercase tracking-wider">${dish.category || 'Specialty'}</span>
+                <div class="flex items-center justify-between text-[11px] text-zinc-400 font-medium gap-2">
+                  <span class="uppercase tracking-wider truncate">${dish.category || 'Specialty'}</span>
                   ${savingsAmount > 0 ? `
                     <span class="text-[10px] font-extrabold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-100">
                       Save ₹${savingsAmount}
@@ -3675,6 +3833,7 @@ function renderFeaturedDishes() {
   container.innerHTML = featured.map(dish => {
     const isVeg = (dish.food_type && dish.food_type.toLowerCase() === 'veg');
     const dishImg = getCategoryDishImage(dish.category, dish.food_type);
+    const spiceBadgeHtml = renderSpiceIndicator(dish.spicy, dish.sweet);
 
     return `
       <div class="food-card bg-white rounded-3xl overflow-hidden border border-zinc-200/80 shadow-sm hover:shadow-xl hover:border-brand-red/30 transition-all duration-300 group flex flex-col justify-between">
@@ -3692,6 +3851,11 @@ function renderFeaturedDishes() {
               </span>
             </div>
 
+            <!-- Bottom-Left Flavour Overlay (Chillies / Sugarcane) -->
+            <div class="absolute bottom-3 left-3 flex items-center gap-1.5">
+              ${spiceBadgeHtml}
+            </div>
+
             <!-- Price Badge on Image -->
             <div class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-white/95 backdrop-blur-xs shadow-md border border-zinc-200 flex items-baseline gap-1.5">
               <span class="font-mono font-bold text-brand-red text-base sm:text-lg tracking-tight price-val">₹ ${dish.price}</span>
@@ -3700,8 +3864,8 @@ function renderFeaturedDishes() {
 
           <!-- Product Details Below Image -->
           <div class="p-5 space-y-2">
-            <div class="flex items-center justify-between text-[11px] text-zinc-400 font-medium">
-              <span class="uppercase tracking-wider">${dish.category || 'Specialty'}</span>
+            <div class="flex items-center justify-between text-[11px] text-zinc-400 font-medium gap-2">
+              <span class="uppercase tracking-wider truncate">${dish.category || 'Specialty'}</span>
               <span class="text-brand-gold font-bold uppercase tracking-wider flex items-center gap-1">
                 Fresh Wok Toss
               </span>
