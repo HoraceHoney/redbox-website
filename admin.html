@@ -3410,7 +3410,11 @@
           <div class="grid grid-cols-2 gap-3">
             <div>
               <label class="block font-semibold mb-1 text-slate-700">Category *</label>
-              <input type="text" id="menu-cat" required placeholder="e.g. Noodles, Fried Rice..." class="w-full px-3 py-2 border rounded-lg">
+              <input type="hidden" id="menu-cat" required>
+              <button type="button" id="btnToggleMenuCategorySlider" onclick="toggleMenuCategorySlider()" class="w-full px-3 py-2 border border-slate-200 rounded-lg bg-white hover:border-brand-red/60 text-left flex items-center justify-between gap-2 transition cursor-pointer focus:outline-none focus:ring-2 focus:ring-red-500">
+                <span id="menuCatSelectedLabel" class="text-xs font-semibold text-slate-800 truncate">Select Category...</span>
+                <svg id="menuCatChevron" class="w-4 h-4 text-slate-400 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </button>
             </div>
             <div>
               <label class="block font-semibold mb-1 text-slate-700">Dietary *</label>
@@ -3419,6 +3423,31 @@
                 <option value="Veg">Veg</option>
                 <option value="Egg">Egg</option>
               </select>
+            </div>
+          </div>
+
+          <!-- Toggleable Food Category Radio Slider Panel -->
+          <div id="menuCategorySliderPanel" class="hidden p-2.5 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
+            <div class="flex items-center justify-between px-0.5">
+              <span class="text-[10px] font-bold text-slate-500 uppercase tracking-wider">Choose Food Category</span>
+              <span id="menuCatCountLabel" class="text-[10px] font-bold text-brand-red"></span>
+            </div>
+            <div class="flex items-stretch gap-2.5">
+              <!-- Vertical Top-Down Category Slider Rail -->
+              <div class="flex flex-col items-center justify-between py-1.5 px-1 bg-white border border-slate-200 rounded-lg shrink-0 select-none" title="Slide top-to-bottom through categories">
+                <span class="text-[9px] font-bold text-slate-400">▲</span>
+                <input type="range" id="modalCategoryVerticalSlider" min="0" max="10" step="1" value="0" oninput="onMenuCategorySliderSlide(this.value)" style="writing-mode: vertical-lr; width: 16px; height: 132px; accent-color: #D9232D; cursor: ns-resize;" aria-label="Category vertical slider">
+                <span class="text-[9px] font-bold text-slate-400">▼</span>
+              </div>
+              <!-- Scrollable Radio List -->
+              <div id="modal-menu-categories-list" class="flex-1 space-y-1 max-h-44 overflow-y-auto pr-1 text-xs custom-scroll">
+                <!-- Populated dynamically by renderMenuCategorySlider() -->
+              </div>
+            </div>
+            <!-- Add New Category at the Bottom -->
+            <div class="pt-2 border-t border-slate-200 flex items-center gap-1.5">
+              <input type="text" id="menuNewCategoryInput" onkeydown="if(event.key==='Enter'){event.preventDefault();addNewMenuCategoryFromModal();}" placeholder="+ Add new category name..." class="flex-1 px-2.5 py-1.5 text-xs border border-slate-200 rounded-lg bg-white focus:outline-none focus:ring-1 focus:ring-brand-red">
+              <button type="button" onclick="addNewMenuCategoryFromModal()" class="px-3 py-1.5 bg-brand-red hover:bg-brand-red-dark text-white text-[11px] font-bold rounded-lg transition cursor-pointer shrink-0">Add</button>
             </div>
           </div>
 
@@ -5870,15 +5899,135 @@ function renderCareersCards() {
       if (btn) btn.innerText = !allChecked ? "Deselect All" : `Select All (${cbs.length} Hubs)`;
     }
 
+    // Toggleable Category Radio Slider + Add New Category
+    let customMenuCategories = [];
+
+    function getAllMenuCategories() {
+      const set = new Set();
+      (appState.menu || []).forEach(m => {
+        const c = (m.category || m.category_name || '').trim();
+        if (c) set.add(c);
+      });
+      customMenuCategories.forEach(c => { if (c) set.add(c); });
+      return Array.from(set).sort((a, b) => a.localeCompare(b));
+    }
+
+    function toggleMenuCategorySlider(forceState = null) {
+      const panel = document.getElementById('menuCategorySliderPanel');
+      const chev = document.getElementById('menuCatChevron');
+      if (!panel) return;
+      const shouldOpen = forceState !== null ? forceState : panel.classList.contains('hidden');
+      if (shouldOpen) {
+        panel.classList.remove('hidden');
+        if (chev) chev.classList.add('rotate-180');
+      } else {
+        panel.classList.add('hidden');
+        if (chev) chev.classList.remove('rotate-180');
+      }
+    }
+
+    function renderMenuCategorySlider(selectedCat = '') {
+      const listEl = document.getElementById('modal-menu-categories-list');
+      const vSlider = document.getElementById('modalCategoryVerticalSlider');
+      const countEl = document.getElementById('menuCatCountLabel');
+      const hiddenInput = document.getElementById('menu-cat');
+      const labelEl = document.getElementById('menuCatSelectedLabel');
+      if (!listEl) return;
+
+      if (selectedCat && !getAllMenuCategories().includes(selectedCat)) {
+        customMenuCategories.push(selectedCat);
+      }
+
+      const cats = getAllMenuCategories();
+      const activeCat = selectedCat || (cats[0] || '');
+      if (hiddenInput) hiddenInput.value = activeCat;
+      if (labelEl) labelEl.textContent = activeCat || 'Select Category...';
+      if (countEl) countEl.textContent = `${cats.length} categories`;
+
+      const activeIdx = Math.max(0, cats.indexOf(activeCat));
+      if (vSlider) {
+        vSlider.min = 0;
+        vSlider.max = Math.max(0, cats.length - 1);
+        vSlider.value = activeIdx;
+      }
+
+      listEl.innerHTML = cats.map((cat, idx) => {
+        const isSelected = cat === activeCat;
+        const safeCat = cat.replace(/"/g, '&quot;');
+        return `
+          <label id="cat-slider-row-${idx}" class="cat-slider-row flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg border cursor-pointer transition ${isSelected ? 'border-brand-red/60 bg-red-50/60' : 'border-slate-200 bg-white hover:bg-slate-50'}">
+            <input type="radio" name="menuCategoryRadio" value="${safeCat}" ${isSelected ? 'checked' : ''} onchange="selectMenuCategoryFromSlider(this.value, ${idx})" style="accent-color: #D9232D;" class="w-3.5 h-3.5 text-brand-red focus:ring-brand-red cursor-pointer">
+            <span class="font-semibold text-[11px] ${isSelected ? 'text-brand-red' : 'text-slate-700'} truncate">${cat}</span>
+          </label>
+        `;
+      }).join('');
+    }
+
+    function selectMenuCategoryFromSlider(catVal, idx = null, shouldScroll = false) {
+      const hiddenInput = document.getElementById('menu-cat');
+      const labelEl = document.getElementById('menuCatSelectedLabel');
+      const vSlider = document.getElementById('modalCategoryVerticalSlider');
+      if (hiddenInput) hiddenInput.value = catVal;
+      if (labelEl) labelEl.textContent = catVal;
+
+      const cats = getAllMenuCategories();
+      const resolvedIdx = idx !== null ? idx : Math.max(0, cats.indexOf(catVal));
+      if (vSlider && Number(vSlider.value) !== resolvedIdx) vSlider.value = resolvedIdx;
+
+      document.querySelectorAll('.cat-slider-row').forEach((row, i) => {
+        const span = row.querySelector('span');
+        const radio = row.querySelector('input[type="radio"]');
+        if (i === resolvedIdx) {
+          row.classList.add('border-brand-red/60', 'bg-red-50/60');
+          row.classList.remove('border-slate-200', 'bg-white');
+          if (span) { span.classList.add('text-brand-red'); span.classList.remove('text-slate-700'); }
+          if (radio) radio.checked = true;
+          if (shouldScroll) row.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        } else {
+          row.classList.remove('border-brand-red/60', 'bg-red-50/60');
+          row.classList.add('border-slate-200', 'bg-white');
+          if (span) { span.classList.remove('text-brand-red'); span.classList.add('text-slate-700'); }
+        }
+      });
+    }
+
+    function onMenuCategorySliderSlide(idxStr) {
+      const idx = parseInt(idxStr, 10) || 0;
+      const cats = getAllMenuCategories();
+      if (cats[idx]) {
+        selectMenuCategoryFromSlider(cats[idx], idx, true);
+      }
+    }
+
+    function addNewMenuCategoryFromModal() {
+      const input = document.getElementById('menuNewCategoryInput');
+      if (!input) return;
+      const newCat = input.value.trim();
+      if (!newCat) {
+        showToast("Please enter a category name.", "error");
+        return;
+      }
+      if (!getAllMenuCategories().some(c => c.toLowerCase() === newCat.toLowerCase())) {
+        customMenuCategories.push(newCat);
+      }
+      input.value = '';
+      renderMenuCategorySlider(newCat);
+      const cats = getAllMenuCategories();
+      const newIdx = cats.indexOf(newCat);
+      if (newIdx !== -1) selectMenuCategoryFromSlider(newCat, newIdx, true);
+      showToast(`Category "${newCat}" added and selected.`);
+    }
+
     function openMenuModal(editIdx = null) {
       document.getElementById('modal-menu').classList.remove('hidden');
+      toggleMenuCategorySlider(false);
 
       if (editIdx !== null) {
         const m = appState.menu[editIdx];
         document.getElementById('modal-menu-title').innerText = "Edit Menu Dish";
         document.getElementById('menu-item-id').value = editIdx;
         document.getElementById('menu-name').value = m.name || m.dish_name || '';
-        document.getElementById('menu-cat').value = m.category || m.category_name || '';
+        renderMenuCategorySlider(m.category || m.category_name || '');
         document.getElementById('menu-diet').value = (m.food_type === 'veg' || m.dietary_type === 'Veg' || m.is_veg === true) ? 'Veg' : 'Non-Veg';
         document.getElementById('menu-price').value = m.price || 249;
         document.getElementById('menu-spicy').value = String(m.spicy || 0);
@@ -5893,6 +6042,7 @@ function renderCareersCards() {
         document.getElementById('modal-menu-title').innerText = "Add Menu Dish";
         document.getElementById('form-menu').reset();
         document.getElementById('menu-item-id').value = '';
+        renderMenuCategorySlider('');
         document.getElementById('menu-spicy').value = '2';
         document.getElementById('menu-sweet').value = '0';
         document.getElementById('menu-image-url').value = '';
