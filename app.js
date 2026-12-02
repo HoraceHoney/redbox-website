@@ -593,8 +593,145 @@ let activeMajorCategory = 'All';
 let activeContinent = 'All';
 let activeCountry = 'All';
 let activeHub = 'All';
+let hasManualHubOverride = false;
+
+// Zero-Permission Region & Currency Detection (URL Param -> Saved Choice -> Timezone/Locale -> Silent IP-Country)
+function resolveHubFromTimezone() {
+  try {
+    const tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || '').toLowerCase();
+    const lang = (navigator.language || '').toLowerCase();
+
+    if (tz.includes('dubai') || tz.includes('muscat') || tz.includes('riyadh') || tz.includes('qatar') || tz.includes('kuwait') || tz.includes('bahrain') || lang.endsWith('-ae') || lang.endsWith('-sa')) {
+      return 'gulf-middle-east';
+    }
+    if (tz.includes('singapore') || tz.includes('kuala_lumpur') || lang.endsWith('-sg') || lang.endsWith('-my')) {
+      return 'southeast-asia';
+    }
+    if (tz.startsWith('europe/') || lang.endsWith('-gb') || lang.endsWith('-uk')) {
+      return 'uk-europe';
+    }
+    if (tz.startsWith('america/') || lang.endsWith('-us') || lang.endsWith('-ca')) {
+      return 'us-east';
+    }
+    if (tz.includes('kolkata') || tz.includes('calcutta') || lang.endsWith('-in')) {
+      return 'india-south';
+    }
+    // Check dynamically added branch countries by timezone/country name
+    const allHubs = getWebsiteAllMenuHubs();
+    for (const [slug, def] of Object.entries(allHubs)) {
+      const cName = (def.country || '').toLowerCase();
+      if (cName && tz.includes(cName.replace(/\s+/g, '_'))) return slug;
+    }
+  } catch (e) {}
+  return 'india-south';
+}
+
+function resolveHubFromCountryCode(countryCode) {
+  const code = (countryCode || '').toUpperCase().trim();
+  const map = {
+    'IN': 'india-south',
+    'AE': 'gulf-middle-east', 'SA': 'gulf-middle-east', 'QA': 'gulf-middle-east', 'KW': 'gulf-middle-east', 'OM': 'gulf-middle-east', 'BH': 'gulf-middle-east',
+    'SG': 'southeast-asia', 'MY': 'southeast-asia',
+    'GB': 'uk-europe', 'UK': 'uk-europe', 'DE': 'uk-europe', 'FR': 'uk-europe', 'IT': 'uk-europe', 'ES': 'uk-europe', 'NL': 'uk-europe', 'IE': 'uk-europe',
+    'US': 'us-east', 'CA': 'us-east'
+  };
+  if (map[code]) return map[code];
+  const allHubs = getWebsiteAllMenuHubs();
+  if (code === 'JP' && allHubs['japan']) return 'japan';
+  if (code === 'AU' && allHubs['australia']) return 'australia';
+  return null;
+}
+
+function applyDetectedHub(hubSlug) {
+  if (!hubSlug) return;
+  activeHub = hubSlug;
+  const hubSelect = document.getElementById('menuFilterHub');
+  if (hubSelect && hubSelect.value !== hubSlug) hubSelect.value = hubSlug;
+  if (document.getElementById('menuItemsGrid')) renderMenuItems();
+  if (document.getElementById('featuredDishesGrid')) renderFeaturedDishes();
+}
+
+function refineHubFromIpCountry() {
+  if (hasManualHubOverride) return;
+  try {
+    const cachedCode = sessionStorage.getItem('redbox_ip_country');
+    if (cachedCode) {
+      const matched = resolveHubFromCountryCode(cachedCode);
+      if (matched && matched !== activeHub) applyDetectedHub(matched);
+      return;
+    }
+  } catch (e) {}
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 2000);
+  fetch('https://api.country.is/', { signal: controller.signal })
+    .then(r => r.ok ? r.json() : null)
+    .then(data => {
+      clearTimeout(timer);
+      if (data && data.country && !hasManualHubOverride) {
+        try { sessionStorage.setItem('redbox_ip_country', data.country); } catch (e) {}
+        const matched = resolveHubFromCountryCode(data.country);
+        if (matched && matched !== activeHub) applyDetectedHub(matched);
+      }
+    })
+    .catch(() => { clearTimeout(timer); });
+}
+
+function detectRegionWithoutGps() {
+  // 1. URL query parameter (?region=... or ?hub=...)
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const paramHub = (params.get('region') || params.get('hub') || '').trim();
+    if (paramHub) {
+      const allHubs = getWebsiteAllMenuHubs();
+      if (allHubs[paramHub] || paramHub === 'All') {
+        hasManualHubOverride = true;
+        activeHub = paramHub;
+        return;
+      }
+    }
+  } catch (e) {}
+
+  // 2. Saved manual preference in localStorage
+  try {
+    const savedHub = localStorage.getItem('redbox_preferred_hub');
+    if (savedHub && savedHub !== 'All') {
+      hasManualHubOverride = true;
+      activeHub = savedHub;
+      return;
+    }
+  } catch (e) {}
+
+  // 3. Instant Browser Timezone & Locale (0ms, zero permission prompt)
+  activeHub = resolveHubFromTimezone();
+
+  // 4. Silent IP-Country refinement in background (zero permission prompt)
+  refineHubFromIpCountry();
+}
+
+// Shared Price Formatter for menu.html & index.html
+function formatDishPriceHtml(dish) {
+  let priceDisplay = `₹ ${dish.price}`;
+  if (activeHub && activeHub !== 'All' && dish.regionalPricing && dish.regionalPricing[activeHub]) {
+    const rp = dish.regionalPricing[activeHub];
+    const sym = rp.symbol === 'AED' ? 'AED ' : rp.symbol;
+    priceDisplay = `${sym}${rp.amount} <span class="text-[10px] text-zinc-400 font-mono">${rp.currency}</span>`;
+  } else if (activeHub && activeHub !== 'All' && activeHub !== 'india-south') {
+    const allHubs = getWebsiteAllMenuHubs();
+    const def = allHubs[activeHub];
+    if (def && dish.price) {
+      const rates = { 'gulf-middle-east': 0.088, 'southeast-asia': 0.032, 'uk-europe': 0.019, 'us-east': 0.024 };
+      const rate = rates[activeHub] || 0.024;
+      const amt = Math.round((Number(dish.price) * rate) * 10) / 10;
+      const sym = def.symbol === 'AED' ? 'AED ' : (def.symbol || '$');
+      priceDisplay = `${sym}${amt} <span class="text-[10px] text-zinc-400 font-mono">${def.currency || 'USD'}</span>`;
+    }
+  }
+  return priceDisplay;
+}
 
 function setupWebsiteMenuFilters() {
+  detectRegionWithoutGps();
   renderWebsiteMajorCategories();
   populateWebsiteContinentFilter();
   populateWebsiteCountryFilter();
@@ -718,7 +855,7 @@ function populateWebsiteHubFilter() {
   }
 
   let options = `<option value="All" ${activeHub === 'All' ? 'selected' : ''}>All Regional Hubs (${hubKeys.length})</option>`;
-  options += hubKeys.map(h => `<option value="${h}" ${h === activeHub ? 'selected' : ''}>${allHubs[h].label}</option>`).join('');
+  options += hubKeys.map(h => `<option value="${h}" ${h === activeHub ? 'selected' : ''}>${allHubs[h].label} (${allHubs[h].currency || 'INR'})</option>`).join('');
   el.innerHTML = options;
 }
 
@@ -744,10 +881,13 @@ let activeTasteBalance = 0; // -3..-1 = sweet level 3..1, 0 = All, 1..3 = spicy 
 
 function onMenuHubChange(val) {
   activeHub = val;
+  hasManualHubOverride = true;
+  try { localStorage.setItem('redbox_preferred_hub', val); } catch (e) {}
   displayedMenuLimit = 12;
   const hubSelect = document.getElementById('menuFilterHub');
   if (hubSelect && hubSelect.value !== val) hubSelect.value = val;
   renderMenuItems();
+  if (document.getElementById('featuredDishesGrid')) renderFeaturedDishes();
 }
 
 function setTasteBalanceFilter(val) {
@@ -863,7 +1003,9 @@ function resetWebsiteMenuFilters() {
   activeTasteBalance = 0;
   activeContinent = 'All';
   activeCountry = 'All';
-  activeHub = 'All';
+  hasManualHubOverride = false;
+  try { localStorage.removeItem('redbox_preferred_hub'); } catch (e) {}
+  activeHub = resolveHubFromTimezone();
   menuSearchQuery = '';
   displayedMenuLimit = 12;
 
@@ -1090,12 +1232,7 @@ function renderMenuItems() {
     const majorCat = getMajorCategory(dish.category || dish.category_name);
 
     // Contextual Price
-    let priceDisplay = `₹ ${dish.price}`;
-    if (activeHub !== 'All' && dish.regionalPricing && dish.regionalPricing[activeHub]) {
-      const rp = dish.regionalPricing[activeHub];
-      const sym = rp.symbol === 'AED' ? 'AED ' : rp.symbol;
-      priceDisplay = `${sym}${rp.amount} <span class="text-[10px] text-zinc-400 font-mono">${rp.currency}</span>`;
-    }
+    const priceDisplay = formatDishPriceHtml(dish);
 
     const spiceBadgeHtml = renderSpiceIndicator(dish.spicy, dish.sweet);
 
@@ -1232,6 +1369,9 @@ async function loadBranchesData() {
     if (document.getElementById('branchContextHeader')) {
       initMenuBranchContext();
     }
+
+    // Initialize Zero-Permission Region & Currency Detection across all pages
+    detectRegionWithoutGps();
 
     // Initialize Global Location State & Nearest Hub Routing across all pages
     initGlobalLocationState();
@@ -3731,6 +3871,8 @@ function renderFeaturedDishes() {
         const spiceLvl = (dish.spicy !== undefined) ? dish.spicy : (matchedMenuDish ? matchedMenuDish.spicy : 2);
         const sweetLvl = (dish.sweet !== undefined) ? dish.sweet : (matchedMenuDish ? matchedMenuDish.sweet : 0);
         const spiceBadgeHtml = renderSpiceIndicator(spiceLvl, sweetLvl);
+        const priceSourceDish = dish.regionalPricing ? dish : (matchedMenuDish || dish);
+        const featuredPriceHtml = formatDishPriceHtml(priceSourceDish);
 
         return `
           <div class="food-card bg-white rounded-3xl overflow-hidden border border-zinc-200/80 shadow-sm hover:shadow-xl hover:border-brand-red/30 transition-all duration-300 group flex flex-col justify-between">
@@ -3768,8 +3910,8 @@ function renderFeaturedDishes() {
 
                 <!-- Price Badge on Image -->
                 <div class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-white/95 backdrop-blur-xs shadow-md border border-zinc-200 flex items-baseline gap-1.5">
-                  <span class="font-mono font-bold text-brand-red text-base sm:text-lg tracking-tight price-val">₹ ${dish.price}</span>
-                  ${dish.originalPrice && dish.originalPrice > dish.price ? `
+                  <span class="font-mono font-bold text-brand-red text-base sm:text-lg tracking-tight price-val">${featuredPriceHtml}</span>
+                  ${dish.originalPrice && dish.originalPrice > dish.price && (!activeHub || activeHub === 'All' || activeHub === 'india-south') ? `
                     <span class="line-through text-xs font-bold text-zinc-400 font-mono">₹ ${dish.originalPrice}</span>
                   ` : ''}
                 </div>
